@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日全球股市观察 | 2026年12月3日</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background:#eef1f6; color:#1a2233; line-height:1.75; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:680px; margin:0 auto; background:#fff; box-shadow:0 2px 40px rgba(20,30,60,.08); }
+  .sub-banner { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 20px; background:linear-gradient(135deg,#1e2a4a,#2a1f45); border-bottom:1px solid rgba(255,255,255,.08); }
+  .sub-banner .sb-text { flex:1; min-width:0; }
+  .sub-banner .sb-text .l1 { font-size:12px; color:rgba(255,255,255,.7); line-height:1.6; }
+  .sub-banner .sb-text .l2 { font-size:12px; color:rgba(255,215,0,.85); line-height:1.6; font-weight:600; }
+  .sub-banner .sb-btns { display:flex; flex-direction:column; gap:6px; flex-shrink:0; }
+  .sub-banner .sb-btn { display:inline-block; padding:7px 14px; border-radius:20px; font-size:11.5px; font-weight:700; text-decoration:none; white-space:nowrap; text-align:center; }
+  .sb-btn.free { background:rgba(255,255,255,.12); color:#fff; border:1px solid rgba(255,255,255,.2); }
+  .sb-btn.paid { background:linear-gradient(135deg,#FFD700,#FFA500); color:#1a2233; border:none; }
+  .nav-bar { display:flex; overflow-x:auto; gap:0; background:#f7f9fc; border-bottom:1px solid #e8ecf3; position:sticky; top:0; z-index:100; -webkit-overflow-scrolling:touch; }
+  .nav-bar::-webkit-scrollbar { display:none; }
+  .nav-bar a { display:block; padding:11px 14px; font-size:12px; font-weight:700; color:#5a6678; text-decoration:none; white-space:nowrap; border-bottom:2px solid transparent; }
+  .nav-bar a:hover { color:#3b6fe0; border-bottom-color:#3b6fe0; background:#fff; }
+  .hero { position:relative; background:linear-gradient(145deg,#131a2e 0%,#1e2a4a 45%,#2a1f45 100%); padding:40px 26px 34px; color:#fff; overflow:hidden; }
+  .hero::before { content:''; position:absolute; width:340px; height:340px; border-radius:50%; background:radial-gradient(circle,rgba(232,72,85,.28) 0%,transparent 68%); top:-150px; right:-110px; }
+  .hero::after { content:''; position:absolute; width:280px; height:280px; border-radius:50%; background:radial-gradient(circle,rgba(64,158,255,.24) 0%,transparent 70%); bottom:-160px; left:-90px; }
+  .hero-inner { position:relative; z-index:2; }
+  .hero .kicker { display:inline-block; font-size:11px; letter-spacing:3px; font-weight:600; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.2); padding:5px 13px; border-radius:20px; margin-bottom:16px; }
+  .hero h1 { font-size:26px; font-weight:800; letter-spacing:-.6px; line-height:1.32; margin-bottom:10px; }
+  .hero h1 em { font-style:normal; color:#ff9aa5; }
+  .hero h1 i { font-style:normal; color:#7ee2a8; }
+  .hero .sub { font-size:13.5px; color:rgba(255,255,255,.72); }
+  .hero .datebar { margin-top:20px; padding-top:16px; border-top:1px solid rgba(255,255,255,.13); display:flex; justify-content:space-between; align-items:center; font-size:12.5px; color:rgba(255,255,255,.55); }
+  .pulse { display:inline-flex; align-items:center; gap:6px; }
+  .dot { width:7px; height:7px; border-radius:50%; background:#4ade80; box-shadow:0 0 0 3px rgba(74,222,128,.22); }
+  .sec { padding:30px 26px; border-bottom:8px solid #f1f4f9; }
+  .sec:last-of-type { border-bottom:none; }
+  .sec-head { display:flex; align-items:center; gap:10px; margin-bottom:18px; }
+  .sec-ico { width:32px; height:32px; border-radius:9px; display:flex; align-items:center; justify-content:center; font-size:16px; flex-shrink:0; }
+  .sec-title { font-size:19px; font-weight:800; letter-spacing:-.3px; }
+  .sec-note { font-size:12px; color:#8892a6; margin-left:auto; white-space:nowrap; }
+  .summary-text { font-size:14px; line-height:2; color:#3d4660; }
+  .summary-text b { color:#1a2233; }
+  .idx-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+  .idx { background:#fafbfd; border:1px solid #e8ecf3; border-radius:11px; padding:12px 9px 11px; position:relative; overflow:hidden; }
+  .idx::before { content:''; position:absolute; left:0; top:0; bottom:0; width:3px; }
+  .idx.up::before { background:#e84855; }
+  .idx.down::before { background:#12a05c; }
+  .idx .n { font-size:11px; color:#7c8698; margin-bottom:5px; font-weight:500; }
+  .idx .v { font-size:15.5px; font-weight:800; letter-spacing:-.4px; font-variant-numeric:tabular-nums; }
+  .idx .c { font-size:11.5px; font-weight:700; margin-top:3px; font-variant-numeric:tabular-nums; }
+  .up .v,.up .c { color:#e84855; }
+  .down .v,.down .c { color:#12a05c; }
+  .statbar { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:#e8ecf3; border-radius:11px; overflow:hidden; margin-top:12px; }
+  .stat { background:#fff; padding:12px 6px; text-align:center; }
+  .stat .k { font-size:10.5px; color:#8892a6; margin-bottom:4px; }
+  .stat .v { font-size:15px; font-weight:800; font-variant-numeric:tabular-nums; }
+  .grp-title { font-size:13px; font-weight:700; color:#3b6fe0; margin:16px 0 10px; padding-left:10px; border-left:3px solid #3b6fe0; }
+  .tbl { width:100%; border-collapse:collapse; font-size:13px; display:table; table-layout:fixed; }
+  .tbl th { text-align:left; font-size:11px; color:#8892a6; font-weight:600; padding:8px 10px; border-bottom:1px solid #e8ecf3; }
+  .tbl td { padding:10px; border-bottom:1px solid #f1f4f9; }
+  .tbl .up { color:#e84855; font-weight:700; }
+  .tbl .down { color:#12a05c; font-weight:700; }
+  .tbl .hot { background:#fff9f0; }
+  .news-legend { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:16px; padding:10px 14px; background:#f7f9fc; border-radius:10px; font-size:12px; color:#5a6678; }
+  .news-legend span { display:flex; align-items:center; gap:5px; }
+  .tag { display:inline-block; font-size:11px; font-weight:700; padding:3px 10px; border-radius:20px; }
+  .tag.a { background:#ffe4e6; color:#c9313e; }
+  .tag.b { background:#fff0dc; color:#b8690f; }
+  .tag.c { background:#e2ecfd; color:#2456c4; }
+  .src { font-size:10px; padding:2px 8px; border-radius:12px; background:#eef2f8; color:#6b7688; }
+  .src.intl { background:#eae4fb; color:#6a4bb8; }
+  .news { position:relative; margin-bottom:16px; border-radius:12px; padding:16px 18px; border:1px solid transparent; }
+  .news:last-child { margin-bottom:0; }
+  .news.a { background:linear-gradient(135deg,#fff5f5,#fff0f0); border-color:#ffd5d5; }
+  .news.b { background:linear-gradient(135deg,#fff9f0,#fff5e8); border-color:#ffe4c4; }
+  .news.c { background:linear-gradient(135deg,#f5f8ff,#f0f5ff); border-color:#d0dff8; }
+  .news-top { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; align-items:center; }
+  .news h3 { font-size:15px; font-weight:800; line-height:1.5; margin-bottom:7px; letter-spacing:-.2px; }
+  .news p { font-size:13px; line-height:1.85; color:#3d4660; margin-bottom:7px; }
+  .news p:last-of-type { margin-bottom:0; }
+  .impact { margin-top:10px; padding:10px 13px; background:rgba(255,255,255,.65); border-radius:8px; border:1px solid rgba(0,0,0,.04); font-size:12.5px; color:#4a5568; line-height:1.8; }
+  .dim { border-radius:12px; padding:16px 18px; margin-bottom:12px; position:relative; overflow:hidden; }
+  .dim:last-child { margin-bottom:0; }
+  .dim::before { content:''; position:absolute; left:0; top:0; bottom:0; width:3px; }
+  .dim.d1::before { background:#e84855; } .dim.d2::before { background:#f0932b; }
+  .dim.d3::before { background:#3b6fe0; } .dim.d4::before { background:#6a4bb8; }
+  .dim.d5::before { background:#12a05c; }
+  .dim.d1 { background:linear-gradient(135deg,#fff5f5,#fff0f0); }
+  .dim.d2 { background:linear-gradient(135deg,#fff9f0,#fff5e8); }
+  .dim.d3 { background:linear-gradient(135deg,#f5f8ff,#f0f5ff); }
+  .dim.d4 { background:linear-gradient(135deg,#f9f5ff,#f5f0ff); }
+  .dim.d5 { background:linear-gradient(135deg,#f0fff5,#e8fff0); }
+  .dim .dim-head { display:flex; align-items:center; gap:8px; margin-bottom:8px; }
+  .dim .dim-name { font-size:14px; font-weight:800; }
+  .dim .dim-star { font-size:12px; color:#f0932b; margin-left:auto; }
+  .dim .dim-text { font-size:13px; line-height:1.85; color:#3d4660; }
+  .chart-wrap { background:#fafbfd; border:1px solid #e8ecf3; border-radius:12px; padding:16px; }
+  .ind-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+  .ind-card { background:#fafbfd; border:1px solid #e8ecf3; border-radius:12px; padding:14px; position:relative; overflow:hidden; }
+  .ind-card::before { content:''; position:absolute; left:0; top:0; bottom:0; width:3px; }
+  .ind-card.up::before { background:#e84855; }
+  .ind-card.down::before { background:#12a05c; }
+  .ind-card .ic-name { font-size:13px; font-weight:700; margin-bottom:6px; }
+  .ind-card .ic-val { font-size:18px; font-weight:800; font-variant-numeric:tabular-nums; }
+  .ind-card .ic-chg { font-size:11px; font-weight:700; margin-top:3px; }
+  .up .ic-val,.up .ic-chg { color:#e84855; }
+  .down .ic-val,.down .ic-chg { color:#12a05c; }
+  .pay-guide { padding:26px; margin:20px 0; background:#f7f9fc; border-radius:14px; border:1px solid #e8ecf3; }
+  .pay-guide h4 { font-size:15px; font-weight:800; margin-bottom:14px; color:#1a2233; }
+  .pg-grid { display:grid; grid-template-columns:1fr; gap:8px; }
+  .pg-item { display:flex; gap:10px; padding:12px 14px; background:#fff; border-radius:10px; border:1px solid #e8ecf3; }
+  .pg-item .pg-ico { font-size:18px; flex-shrink:0; }
+  .pg-item .pg-body { flex:1; }
+  .pg-item .pg-label { font-size:12px; font-weight:700; color:#3b6fe0; margin-bottom:3px; }
+  .pg-item .pg-free { font-size:11.5px; color:#8892a6; margin-bottom:2px; }
+  .pg-item .pg-paid { font-size:12px; color:#1a2233; font-weight:600; }
+  .pg-extra { margin-top:14px; padding:12px 14px; background:rgba(59,111,224,.06); border-radius:10px; font-size:12px; color:#3d4660; line-height:1.8; }
+  .pg-extra b { color:#3b6fe0; }
+  .cta-box { background:linear-gradient(135deg,#1e2a4a,#2a1f45); border-radius:16px; padding:28px 24px; color:#fff; text-align:center; margin:20px 0; }
+  .cta-box h3 { font-size:20px; font-weight:800; margin-bottom:10px; }
+  .cta-box p { font-size:13px; color:rgba(255,255,255,.75); margin-bottom:16px; line-height:1.8; }
+  .cta-box .cta-btn { display:inline-block; padding:12px 32px; background:linear-gradient(135deg,#FFD700,#FFA500); color:#1a2233; font-size:14px; font-weight:800; border-radius:24px; text-decoration:none; }
+  .qa-item { background:#fafbfd; border:1px solid #e8ecf3; border-radius:12px; padding:16px; margin-bottom:10px; }
+  .qa-item:last-child { margin-bottom:0; }
+  .qa-q { font-size:14px; font-weight:700; color:#1a2233; margin-bottom:8px; }
+  .qa-a { font-size:13px; color:#3d4660; line-height:1.8; }
+  .vote-opt { background:#fafbfd; border:1px solid #e8ecf3; border-radius:10px; padding:12px 16px; margin-bottom:8px; font-size:13px; color:#3d4660; cursor:pointer; transition:all .2s; }
+  .vote-opt:hover { background:#f0f5ff; border-color:#3b6fe0; }
+  .footer { background:#1a2233; padding:30px 26px; color:rgba(255,255,255,.6); font-size:12px; line-height:1.8; }
+  .footer a { color:rgba(255,255,255,.8); text-decoration:none; }
+  @media (max-width:480px) {
+    .hero h1 { font-size:22px; }
+    .idx-grid { grid-template-columns:repeat(2,1fr); }
+    .statbar { grid-template-columns:repeat(2,1fr); }
+    .ind-grid { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- 订阅横幅 -->
+<div class="sub-banner">
+  <div class="sb-text">
+    <div class="l1">免费版：核心数据+简版分析</div>
+    <div class="l2">付费版：完整版·今日速览+五维度深挖+策略研判</div>
+  </div>
+  <div class="sb-btns">
+    <a href="#subscribe" class="sb-btn free">⭐订阅免费版</a>
+    <a href="https://zsxq.com/join?group_id=88884524422882" class="sb-btn paid" target="_blank">💎加入知识星球</a>
+  </div>
+</div>
+
+<!-- 导航条 -->
+<div class="nav-bar">
+  <a href="#a-stock">A股速览</a>
+  <a href="#global">全球市场</a>
+  <a href="#news">环球要闻</a>
+  <a href="#dims">五维度分析</a>
+  <a href="#chart">涨跌对比</a>
+  <a href="#industry">产业热力图</a>
+  <a href="#qa">今日问答</a>
+  <a href="#vote">今日投票</a>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="kicker">DAILY GLOBAL MARKET WATCH</div>
+    <h1>
+      化工涨停潮vs科技退潮，沪指<em>-0.10%</em>收3664<br>
+      成交<em>1.64万亿</em>缩量1900亿，3534股上涨<br>
+      道指<em>七连涨</em>+0.63%，英伟达<em>-3%</em>蒸发7900亿<br>
+      KOSPI <em>+3.17%</em>飙5518，日经<em>+1.61%</em>破61600
+    </h1>
+    <div class="sub">资金从AI硬件切向特种化工——国资委组建中国特种化工集团，30余只化工股涨停；美股道指七连涨但纳指-0.45%，英伟达跌3%结束三连涨</div>
+    <div class="datebar">
+      <span>2026年12月3日 星期四</span>
+      <span class="pulse"><span class="dot"></span>数据截至 16:00 CST</span>
+    </div>
+  </div>
+</div>
+
+<!-- 今日核心摘要 -->
+<div class="sec" id="summary">
+  <div class="sec-head">
+    <div class="sec-ico" style="background:#f0f5ff;">📋</div>
+    <div class="sec-title">今日核心摘要</div>
+  </div>
+  <div class="summary-text">
+    <p><b>化工涨停潮，科技退潮：</b>国资委12月2日公告组建中国特种化工集团（央企第101家），当晚两家民爆公司划转，今天化工板块30余只涨停——迪尔化工+30%、正丹股份+20%、长华化学+20%。量子科技同步爆发（八家海外科技巨头联合支持后量子密码迁移），国盾量子+20%。但GPU/AI漫剧/人形机器人集体回调——沐曦-6%、寒武纪-5%、芒果超媒-10%。指数小跌但3534股上涨，典型的"权重撑面子、题材换方向"。</p>
+    <p><b>道指七连涨，英伟达跌3%：</b>隔夜美股道指+0.63%报51257（2025年5月以来最长连涨），但纳指-0.45%、标普-0.04%。英伟达-3%结束三连涨，一夜蒸发约7900亿人民币——黄仁勋刚完成近12小时GTC演讲，市场"买预期卖事实"。存储股集体下跌（西部数据-4%、希捷-2%），Anthropic连涨5天创收盘新高。医疗+1.68%、公用事业+1.43%领涨——资金从科技切向防御。</p>
+    <p><b>亚太全线走强，韩国KOSPI+3.17%：</b>日经225+1.61%报61609（软银+8.7%领涨），KOSPI+3.17%报5518——韩元走强+外资回流。欧股DAX+1.00%、CAC40+1.72%、富时100+1.29%集体收涨。ADP就业数据爆冷（低于预期），市场押注美联储放缓加息节奏，黄金反弹至3661美元。</p>
+  </div>
+</div>
+
+<!-- A股速览 -->
+<div class="sec" id="a-stock">
+  <div class="sec-head">
+    <div class="sec-ico" style="background:#fff0f0;">📊</div>
+    <div class="sec-title">A股速览</div>
+    <div class="sec-note">12月3日 16:00 CST</div>
+  </div>
+  <div class="idx-grid">
+    <div class="idx down">
+      <div class="n">上证指数</div>
+      <div class="v">3664.02</div>
+      <div class="c">-0.10%</div>
+    </div>
+    <div class="idx down">
+      <div class="n">深证成指</div>
+      <div class="v">11035.20</div>
+      <div class="c">-0.25%</div>
+    </div>
+    <div class="idx down">
+      <div class="n">创业板指</div>
+      <div class="v">2464.51</div>
+      <div class="c">-0.80%</div>
+    </div>
+    <div class="idx down">
+      <div class="n">科创50</div>
+      <div class="v">~1380</div>
+      <div class="c">-1.04%</div>
+    </div>
+  </div>
+  <div class="statbar">
+    <div class="stat">
+      <div class="k">成交额</div>
+      <div class="v" style="color:#12a05c;">1.64万亿</div>
+    </div>
+    <div class="stat">
+      <div class="k">较昨日</div>
+      <div class="v" style="color:#12a05c;">缩量1900亿</div>
+    </div>
+    <div class="stat">
+      <div class="k">涨停</div>
+      <div class="v" style="color:#e84855;">92家</div>
+    </div>
+    <div class="stat">
+      <div class="k">上涨家数</div>
+      <div class="v" style="color:#e84855;">3534家</div>
+    </div>
+  </div>
+</div>
+
+<!-- 全球市场 -->
+<div class="sec" id="global">
+  <div class="sec-head">
+    <div class="sec-ico" style="background:#f0f5ff;">🌏</div>
+    <div class="sec-title">全球市场</div>
+  </div>
+
+  <div class="grp-title">港股</div>
+  <table class="tbl">
+    <tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr>
+    <tr class="hot"><td>恒生指数</td><td>22536.62</td><td class="down">-0.56%</td></tr>
+    <tr><td>恒生科技</td><td>3517.81</td><td class="down">-0.64%</td></tr>
+  </table>
+
+  <div class="grp-title">亚太</div>
+  <table class="tbl">
+    <tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr>
+    <tr class="hot"><td>日经225</td><td>61609.90</td><td class="up">+1.61%</td></tr>
+    <tr><td>KOSPI</td><td>5518.00</td><td class="up">+3.17%</td></tr>
+  </table>
+
+  <div class="grp-title">美股（12月2日收盘）</div>
+  <table class="tbl">
+    <tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr>
+    <tr class="hot"><td>道琼斯</td><td>51257.32</td><td class="up">+0.63%</td></tr>
+    <tr><td>标普500</td><td>7401.26</td><td class="down">-0.04%</td></tr>
+    <tr><td>纳斯达克</td><td>24689.01</td><td class="down">-0.45%</td></tr>
+    <tr><td>费城半导体</td><td>~9724</td><td class="down">-1.60%</td></tr>
+  </table>
+
+  <div class="grp-title">欧股（12月3日收盘）</div>
+  <table class="tbl">
+    <tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr>
+    <tr class="hot"><td>德国DAX</td><td>~25870</td><td class="up">+1.00%</td></tr>
+    <tr><td>法国CAC40</td><td>~8290</td><td class="up">+1.72%</td></tr>
+    <tr><td>英国富时100</td><td>~10832</td><td class="up">+1.29%</td></tr>
+  </table>
+</div>
+
+<!-- 环球要闻 -->
+<div class="sec" id="news">
+  <div class="sec-head">
+    <div class="sec-ico" style="background:#fff5e8;">📰</div>
+    <div class="sec-title">环球要闻</div>
+    <div class="sec-note">9条</div>
+  </div>
+  <div class="news-legend">
+    <span><span class="tag a">极重要</span> 4条</span>
+    <span><span class="tag b">重要</span> 3条</span>
+    <span><span class="tag c">关注</span> 2条</span>
+  </div>
+
+  <!-- 1 -->
+  <div class="news a">
+    <div class="news-top">
+      <span class="tag a">极重要</span>
+      <span class="src">国资委</span>
+      <span class="src">新浪财经</span>
+      <span class="src">中国证券报</span>
+    </div>
+    <h3>国务院批准组建中国特种化工集团，央企增至101家</h3>
+    <p>国资委12月2日公告，经国务院批准组建中国特种化工集团有限公司，列央企名录第10位。当晚两家民爆与特种材料公司公告将划转至新集团。</p>
+    <div class="impact"><b>说人话：</b>央企重组又来了——这次是特种化工。今天化工板块30余只涨停就是市场在"炒预期"。但注意，央企重组概念历来"消息当天涨最猛，第二天就开始分化"。迪尔化工+30%、正丹股份+20%这种，追高要谨慎。</div>
+  </div>
+
+  <!-- 2 -->
+  <div class="news a">
+    <div class="news-top">
+      <span class="tag a">极重要</span>
+      <span class="src intl">Bloomberg</span>
+      <span class="src intl">CNBC</span>
+      <span class="src">财联社</span>
+    </div>
+    <h3>英伟达-3%蒸发7900亿，黄仁勋GTC演讲后"卖事实"</h3>
+    <p>英伟达收跌3%报约163美元，结束三连涨。黄仁勋刚完成近12小时GTC大会演讲，但市场选择"买预期卖事实"。存储股集体下跌：西部数据-4%、希捷-2%、SK海力士/美光-1%+。</p>
+    <div class="impact"><b>说人话：</b>前一天费半+4.71%涨太猛，今天获利了结很正常。真正值得注意的不是英伟达跌3%，而是Anthropic连涨5天创收盘新高——AI的"主角"正在从硬件（英伟达）切向应用（Anthropic）。这个趋势已经持续两个月了。</div>
+  </div>
+
+  <!-- 3 -->
+  <div class="news a">
+    <div class="news-top">
+      <span class="tag a">极重要</span>
+      <span class="src intl">Reuters</span>
+      <span class="src intl">WSJ</span>
+      <span class="src">财联社</span>
+    </div>
+    <h3>美国ADP就业数据爆冷，10年美债从5.06%回落</h3>
+    <p>美国11月ADP私营部门就业数据低于市场预期，发布后美债收益率快速下行、黄金反弹。现货黄金涨1.5%报3661美元，现货白银涨3.2%报44.55美元。</p>
+    <div class="impact"><b>说人话：</b>就业数据弱=美联储有理由不加息那么猛。市场瞬间从"12月必加50bp"变成"也许只加25bp"。黄金从3570拉到3679——如果这个趋势持续，对A股科技成长股是利好（分母端压力减轻）。</div>
+  </div>
+
+  <!-- 4 -->
+  <div class="news a">
+    <div class="news-top">
+      <span class="tag a">极重要</span>
+      <span class="src intl">NIST</span>
+      <span class="src intl">Bloomberg</span>
+      <span class="src">知乎</span>
+    </div>
+    <h3>八家海外科技巨头联合支持后量子密码迁移指引</h3>
+    <p>12月2日，八家海外科技巨头联合声明支持美国政府后量子密码（PQC）迁移指引，呼吁尽快转向NIST标准。量子科技/网络安全概念今日爆发。</p>
+    <div class="impact"><b>说人话：</b>量子计算威胁现有加密体系，所以各国都在搞"抗量子密码"。国盾量子+20%、科大国创+20%、山石网科+20%——这是产业催化，不是纯炒概念。但A股量子科技历来"涨一天歇三天"，别追高。</div>
+  </div>
+
+  <!-- 5 -->
+  <div class="news b">
+    <div class="news-top">
+      <span class="tag b">重要</span>
+      <span class="src intl">CNBC</span>
+      <span class="src">华尔街见闻</span>
+    </div>
+    <h3>道指七连涨创2025年5月以来最长，但纳指-0.45%</h3>
+    <p>道指+0.63%报51257实现七连涨，医疗+1.68%、公用事业+1.43%领涨。但纳指-0.45%、标普-0.04%——标普11大板块七涨四跌，通信服务-1.47%、科技-0.93%领跌。</p>
+    <div class="impact"><b>说人话：</b>道指七连涨看着唬人，但仔细看是"旧经济"在涨（医疗/公用事业/金融），科技在跌。这不是风险偏好上升，是资金在换座位——从成长切向价值/防御。</div>
+  </div>
+
+  <!-- 6 -->
+  <div class="news b">
+    <div class="news-top">
+      <span class="tag b">重要</span>
+      <span class="src">财联社</span>
+      <span class="src">华泰证券</span>
+    </div>
+    <h3>DeepSeek披露昇腾950DT线上运行数据，国产算力验证</h3>
+    <p>12月1日DeepSeek更新开源推理框架，披露华为昇腾950DT线上运行数据——单卡吞吐和卡时收入已有量化参照。华泰证券称"国产算力承接头部模型推理需求获生产环境验证"。</p>
+    <div class="impact"><b>说人话：</b>这是国产算力的标志性事件——以前说"国产替代"都是政策驱动，现在有头部模型（DeepSeek V4.1 Flash）真的跑在昇腾上了。常山北明6连板、荣联科技涨停，华为算力概念延续活跃。</div>
+  </div>
+
+  <!-- 7 -->
+  <div class="news b">
+    <div class="news-top">
+      <span class="tag b">重要</span>
+      <span class="src">央行</span>
+      <span class="src">中国证券网</span>
+    </div>
+    <h3>央行4510亿逆回购维稳，12月流动性无忧</h3>
+    <p>12月3日央行开展4510亿元隔夜逆回购操作，利率1.25%不变。月初大额净投放呵护跨年，银行间流动性充裕。</p>
+    <div class="impact"><b>说人话：</b>12月是财政支出大月+跨年资金需求高峰，央行提前放水维稳。短期利率不会大幅波动，对债市和股市都是"温和利好"——别指望降息，但也不会收紧。</div>
+  </div>
+
+  <!-- 8 -->
+  <div class="news c">
+    <div class="news-top">
+      <span class="tag c">关注</span>
+      <span class="src intl">WSJ</span>
+      <span class="src">新浪</span>
+    </div>
+    <h3>黄仁勋将出席美参议院听证会，AI出口管制成焦点</h3>
+    <p>英伟达CEO黄仁勋12月3日作为唯一证人出席参议院银行委员会听证，主题为"保护美国AI优势与出口管制监督"。商务部长卢特尼克也改期出席英伟达相关听证。</p>
+    <div class="impact"><b>说人话：</b>美国政府对英伟达的"监管+出口管制"双管齐下。黄仁勋去国会作证本身不是坏事（说明英伟达还是AI行业代言人），但如果听证会导致更严格的对华出口限制，对A股半导体是"短期利空+长期利好"（利空情绪，利好国产替代）。</div>
+  </div>
+
+  <!-- 9 -->
+  <div class="news c">
+    <div class="news-top">
+      <span class="tag c">关注</span>
+      <span class="src">新华财经</span>
+      <span class="src">腾讯新闻</span>
+    </div>
+    <h3>KOSPI+3.17%飙5518，韩元走强外资回流</h3>
+    <p>韩国KOSPI指数大涨3.17%报5518点，创近期新高。韩元走强叠加外资回流，三星/SK海力士/现代汽车全线上涨。软银+8.7%带动日经225+1.61%报61609。</p>
+    <div class="impact"><b>说人话：</b>亚太今天全线走强——韩国+3.17%、日本+1.61%，外资在"回补亚洲"。A股虽然没涨，但3534股上涨说明资金没跑，只是在换方向（从科技切向化工/量子）。如果亚太继续走强，明天A股有望跟涨。</div>
+  </div>
+</div>
+
+<!-- 五维度分析 -->
+<div class="sec" id="dims">
+  <div class="sec-head">
+    <div class="sec-ico" style="background:#f9f5ff;">🔍</div>
+    <div class="sec-title">五维度分析</div>
+  </div>
+
+  <div class="dim d1">
+    <div class="dim-head">
+      <span class="dim-name">📡 消息面</span>
+      <span class="dim-star">★★★★☆</span>
+    </div>
+    <div class="dim-text">中国特种化工集团组建+八家科技巨头支持后量子密码迁移，两个催化驱动化工/量子科技涨停潮。但英伟达-3%+存储股下跌，科技硬件端承压。DeepSeek披露昇腾950DT数据验证国产算力。</div>
+  </div>
+
+  <div class="dim d2">
+    <div class="dim-head">
+      <span class="dim-name">💭 情绪面</span>
+      <span class="dim-star">★★★☆☆</span>
+    </div>
+    <div class="dim-text">指数小跌但3534股上涨、92家涨停——情绪不差，只是方向在换。缩量1900亿说明资金观望，没跑但也没加仓。AI漫剧/人形机器人退潮，化工/量子接棒——轮动加速，持股体验差。</div>
+  </div>
+
+  <div class="dim d3">
+    <div class="dim-head">
+      <span class="dim-name">📈 技术面</span>
+      <span class="dim-star">★★★☆☆</span>
+    </div>
+    <div class="dim-text">沪指3664窄幅震荡，3650-3680区间已经横盘一周。创业板-0.80%相对偏弱，2450是短期支撑。成交1.64万亿连续缩量，如果跌破1.5万亿要警惕变盘向下。</div>
+  </div>
+
+  <div class="dim d4">
+    <div class="dim-head">
+      <span class="dim-name">📜 政策面</span>
+      <span class="dim-star">★★★★☆</span>
+    </div>
+    <div class="dim-text">央企重组（特种化工集团）释放"国企改革深化"信号。央行4510亿逆回购维稳跨年流动性。12月中央经济工作会议临近，市场期待增量政策。商务部下午3时例行发布会值得关注。</div>
+  </div>
+
+  <div class="dim d5">
+    <div class="dim-head">
+      <span class="dim-name">💰 资金面</span>
+      <span class="dim-star">★★★☆☆</span>
+    </div>
+    <div class="dim-text">化学制品+17.41亿、电子化学品+13.57亿、贵金属+8.36亿领涨——资金从科技硬件切向化工/贵金属。数字货币/网络安全/量子科技+10.11亿。GPU/AI漫剧/人形机器人方向资金流出。</div>
+  </div>
+</div>
+
+<!-- 涨跌对比图 -->
+<div class="sec" id="chart">
+  <div class="sec-head">
+    <div class="sec-ico" style="background:#f0fff5;">📊</div>
+    <div class="sec-title">涨跌对比</div>
+  </div>
+  <div class="chart-wrap">
+    <canvas id="chart1" height="280"></canvas>
+  </div>
+</div>
+
+<!-- 产业热力图 -->
+<div class="sec" id="industry">
+  <div class="sec-head">
+    <div class="sec-ico" style="background:#fff5e8;">🔥</div>
+    <div class="sec-title">产业热力图</div>
+  </div>
+  <div class="ind-grid">
+    <div class="ind-card up">
+      <div class="ic-name">化工</div>
+      <div class="ic-val">+5.2%</div>
+      <div class="ic-chg">特种化工集团组建催化</div>
+    </div>
+    <div class="ind-card up">
+      <div class="ic-name">量子科技</div>
+      <div class="ic-val">+4.8%</div>
+      <div class="ic-chg">后量子密码迁移指引</div>
+    </div>
+    <div class="ind-card up">
+      <div class="ic-name">网络安全</div>
+      <div class="ic-val">+3.5%</div>
+      <div class="ic-chg">政策+产业双催化</div>
+    </div>
+    <div class="ind-card up">
+      <div class="ic-name">华为算力</div>
+      <div class="ic-val">+2.8%</div>
+      <div class="ic-chg">昇腾950DT数据验证</div>
+    </div>
+    <div class="ind-card down">
+      <div class="ic-name">GPU</div>
+      <div class="ic-val">-3.2%</div>
+      <div class="ic-chg">沐曦-6%、寒武纪-5%</div>
+    </div>
+    <div class="ind-card down">
+      <div class="ic-name">AI漫剧</div>
+      <div class="ic-val">-4.5%</div>
+      <div class="ic-chg">芒果超媒-10%领跌</div>
+    </div>
+  </div>
+</div>
+
+<!-- 付费引导 -->
+<div class="sec" id="subscribe">
+  <div class="pay-guide">
+    <h4>📖 付费版是完整版，不用回去翻网页</h4>
+    <p style="font-size:12.5px;color:#3d4660;margin-bottom:14px;line-height:1.8;">免费版给你结论，付费版给你<b>推理过程+完整数据</b>。付费版包含今日全部事实层（A股速览/全球市场/环球要闻9条），另外还包含这些深度模块：</p>
+    <div class="pg-grid">
+      <div class="pg-item">
+        <div class="pg-ico">📡</div>
+        <div class="pg-body">
+          <div class="pg-label">消息面</div>
+          <div class="pg-free">免费版：★★★★☆ 一句话评级</div>
+          <div class="pg-paid">付费版：5-7条数据 + 推理过程 + 结论（特种化工后续怎么走/量子科技持续性几何）</div>
+        </div>
+      </div>
+      <div class="pg-item">
+        <div class="pg-ico">💭</div>
+        <div class="pg-body">
+          <div class="pg-label">情绪面</div>
+          <div class="pg-free">免费版：★★★☆☆ 一句话评级</div>
+          <div class="pg-paid">付费版：涨停/跌停家数趋势 + 换手率异动 + 龙虎榜机构席位 + 情绪结论</div>
+        </div>
+      </div>
+      <div class="pg-item">
+        <div class="pg-ico">📈</div>
+        <div class="pg-body">
+          <div class="pg-label">技术面</div>
+          <div class="pg-free">免费版：★★★☆☆ 一句话评级</div>
+          <div class="pg-paid">付费版：MACD/KDJ/布林带 + 支撑压力位 + 量价背离分析 + 技术结论</div>
+        </div>
+      </div>
+      <div class="pg-item">
+        <div class="pg-ico">📜</div>
+        <div class="pg-body">
+          <div class="pg-label">政策面</div>
+          <div class="pg-free">免费版：★★★★☆ 一句话评级</div>
+          <div class="pg-paid">付费版：央企重组逻辑 + 央行操作解读 + 12月中央经济工作会议前瞻 + 政策结论</div>
+        </div>
+      </div>
+      <div class="pg-item">
+        <div class="pg-ico">💰</div>
+        <div class="pg-body">
+          <div class="pg-label">资金面</div>
+          <div class="pg-free">免费版：★★★☆☆ 一句话评级</div>
+          <div class="pg-paid">付费版：北向/南向/主力三路净额 + 行业TOP5流入流出 + 两融余额 + 资金结论（谁在买/谁在跑/钱去哪了）</div>
+        </div>
+      </div>
+    </div>
+    <div class="pg-extra">
+      <b>另外还包含这些模块：</b>板块热力图（10大板块格局总结）· 焦点个股（16个chip卡片+三个对比深度分析）· 大宗商品（18行详细表格+四段解读）· 产业高频数据（6个产业×6条量化数据）· 策略研判（短期+中期+长期+9个方向标签+7条风险清单）· 每日问答
+    </div>
+  </div>
+  <div class="cta-box">
+    <h3>📊 每日18:00，全球股市深度研报</h3>
+    <p>免费版看结论，付费版看推理。加入知识星球，获得完整深度分析。</p>
+    <a href="https://zsxq.com/join?group_id=88884524422882" class="cta-btn" target="_blank">💎 加入知识星球 · 见势研究</a>
+  </div>
+</div>
+
+<!-- 今日问答 -->
+<div class="sec" id="qa">
+  <div class="sec-head">
+    <div class="sec-ico" style="background:#f0f5ff;">❓</div>
+    <div class="sec-title">今日问答</div>
+  </div>
+  <div class="qa-item">
+    <div class="qa-q">Q：化工涨停潮能持续几天？</div>
+    <div class="qa-a">A：央企重组概念历来"消息当天最猛，第二天分化"。今天30余只涨停，明天大概率只有龙头（迪尔化工/正丹股份）能封住，其余跟风股会回落。如果想参与，只碰龙头，不碰跟风。</div>
+  </div>
+  <div class="qa-item">
+    <div class="qa-q">Q：英伟达跌3%，A股半导体要跟着跌吗？</div>
+    <div class="qa-a">A：今天GPU板块已经跌了（沐曦-6%、寒武纪-5%），但华为算力概念逆势走强（常山北明6连板）。A股半导体现在分两条线：①跟着英伟达走的（GPU/存储）——短期承压；②国产替代线（华为算力/光刻胶）——独立行情。别把两条线混为一谈。</div>
+  </div>
+  <div class="qa-item">
+    <div class="qa-q">Q：ADP数据爆冷，美联储12月还会加息吗？</div>
+    <div class="qa-a">A：会加，但可能从50bp降到25bp。ADP只是私营部门就业，不代表全部。真正决定的是12月13日的非农数据。如果非农也弱，25bp概率大增；如果非农强劲，50bp还是跑不了。短期对A股是利好（分母端压力减轻）。</div>
+  </div>
+</div>
+
+<!-- 今日投票 -->
+<div class="sec" id="vote">
+  <div class="sec-head">
+    <div class="sec-ico" style="background:#fff0f0;">🗳️</div>
+    <div class="sec-title">今日投票</div>
+  </div>
+  <p style="font-size:14px;font-weight:700;margin-bottom:12px;">化工涨停潮+量子科技爆发，你认为资金切换的方向是？</p>
+  <div class="vote-opt">A. 真切换——化工/量子是新主线，科技退潮</div>
+  <div class="vote-opt">B. 一日游——明天科技回来，化工/量子歇菜</div>
+  <div class="vote-opt">C. 轮动——两条线交替涨，持股体验差</div>
+  <div class="vote-opt">D. 都不看好——缩量市场没主线</div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+  <p><b style="color:rgba(255,255,255,.9);">每日全球股市观察</b> · 2026年12月3日</p>
+  <p style="margin-top:8px;">数据来源：上海证券交易所、深圳证券交易所、香港交易所、纽约证券交易所、纳斯达克、伦敦金属交易所、中国人民银行、美国财政部、Reuters、Bloomberg、CNBC、WSJ、FT、新华财经、财联社、中国证券报</p>
+  <p style="margin-top:8px;">更新时间：每个交易日 18:00 CST</p>
+  <p style="margin-top:8px;">© 2026 见势研究 · 本报告仅供参考，不构成投资建议。市场有风险，投资需谨慎。</p>
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script>
+const ctx = document.getElementById('chart1').getContext('2d');
+new Chart(ctx, {
+  type: 'bar',
+  data: {
+    labels: ['化工','量子科技','网络安全','华为算力','贵金属','日经225','KOSPI','DAX','富时100','沪指','深成指','创业板','科创50','恒生指数','恒生科技','GPU','AI漫剧','人形机器人','影视院线','白酒'],
+    datasets: [{
+      data: [5.2,4.8,3.5,2.8,2.1,1.61,3.17,1.0,1.29,-0.10,-0.25,-0.80,-1.04,-0.56,-0.64,-3.2,-4.5,-2.8,-3.5,-1.8],
+      backgroundColor: function(ctx) {
+        return ctx.raw >= 0 ? '#e84855' : '#12a05c';
+      },
+      borderRadius: 4,
+      barThickness: 18
+    }]
+  },
+  options: {
+    indexAxis: 'y',
+    responsive: true,
+    plugins: {
+      legend: { display: false },
+      tooltip: {
+        callbacks: {
+          label: function(ctx) { return (ctx.raw > 0 ? '+' : '') + ctx.raw + '%'; }
+        }
+      }
+    },
+    scales: {
+      x: {
+        grid: { color: '#f1f4f9' },
+        ticks: { callback: function(v) { return v + '%'; }, font: { size: 11 } }
+      },
+      y: {
+        grid: { display: false },
+        ticks: { font: { size: 11, weight: '600' } }
+      }
+    }
+  }
+});
+</script>
+</body>
+</html>
