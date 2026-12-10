@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日全球股市观察 | 2026年12月10日</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f5f7fa; color: #1a1a1a; line-height: 1.6; }
+.container { max-width: 480px; margin: 0 auto; background: #fff; }
+.sub-banner { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; }
+.sub-banner .text { flex: 1; }
+.sub-banner .text .line1 { font-size: 13px; color: rgba(255,255,255,0.9); margin-bottom: 4px; }
+.sub-banner .text .line2 { font-size: 12px; color: rgba(255,255,255,0.75); }
+.sub-banner .buttons { display: flex; gap: 8px; }
+.sub-banner .btn { padding: 8px 14px; border-radius: 20px; font-size: 12px; font-weight: 600; text-decoration: none; transition: all 0.2s; }
+.sub-banner .btn-free { background: rgba(255,255,255,0.2); color: #fff; border: 1px solid rgba(255,255,255,0.3); }
+.sub-banner .btn-paid { background: #FFD700; color: #1a1a1a; }
+.nav-bar { background: #fff; border-bottom: 1px solid #e8e8e8; display: flex; overflow-x: auto; white-space: nowrap; padding: 0 10px; position: sticky; top: 0; z-index: 100; }
+.nav-bar a { display: inline-block; padding: 14px 12px; color: #666; text-decoration: none; font-size: 13px; font-weight: 500; border-bottom: 2px solid transparent; }
+.nav-bar a.active { color: #667eea; border-bottom-color: #667eea; }
+.hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; padding: 32px 24px; }
+.hero .kicker { font-size: 11px; letter-spacing: 2px; opacity: 0.8; margin-bottom: 12px; text-transform: uppercase; }
+.hero h1 { font-size: 24px; font-weight: 700; line-height: 1.4; margin-bottom: 16px; }
+.hero h1 em { color: #FFD700; font-style: normal; }
+.hero h1 i { color: #90EE90; font-style: normal; }
+.hero .sub { font-size: 14px; opacity: 0.9; margin-bottom: 20px; }
+.hero .datebar { display: flex; justify-content: space-between; align-items: center; font-size: 12px; opacity: 0.8; }
+.hero .pulse { display: flex; align-items: center; gap: 6px; }
+.hero .dot { width: 8px; height: 8px; background: #4ade80; border-radius: 50%; animation: pulse 2s infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+.summary { padding: 24px 20px; background: #f8f9ff; border-bottom: 1px solid #e8e8e8; }
+.summary h2 { font-size: 18px; font-weight: 700; margin-bottom: 16px; color: #1a1a1a; }
+.summary p { font-size: 14px; line-height: 1.8; color: #333; margin-bottom: 12px; }
+.summary p:last-child { margin-bottom: 0; }
+.summary strong { color: #667eea; }
+.section { padding: 24px 20px; border-bottom: 1px solid #e8e8e8; }
+.section h2 { font-size: 18px; font-weight: 700; margin-bottom: 16px; color: #1a1a1a; display: flex; align-items: center; gap: 8px; }
+.section .icon { font-size: 20px; }
+.idx-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 16px; }
+.idx-card { background: #f8f9ff; border-radius: 8px; padding: 12px 10px; text-align: center; }
+.idx-card .name { font-size: 11px; color: #666; margin-bottom: 6px; }
+.idx-card .value { font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+.idx-card .change { font-size: 13px; font-weight: 600; }
+.idx-card.up .value, .idx-card.up .change { color: #e74c3c; }
+.idx-card.down .value, .idx-card.down .change { color: #27ae60; }
+.statbar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.stat { background: #f8f9ff; border-radius: 6px; padding: 10px 8px; text-align: center; }
+.stat .label { font-size: 10px; color: #999; margin-bottom: 4px; }
+.stat .val { font-size: 14px; font-weight: 700; color: #1a1a1a; }
+.market-group { margin-bottom: 20px; }
+.market-group:last-child { margin-bottom: 0; }
+.market-group h3 { font-size: 14px; font-weight: 600; color: #667eea; margin-bottom: 12px; padding-left: 10px; border-left: 3px solid #667eea; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+table th { text-align: left; padding: 8px 10px; background: #f8f9ff; color: #666; font-weight: 600; font-size: 12px; border-bottom: 1px solid #e8e8e8; }
+table td { padding: 10px; border-bottom: 1px solid #f0f0f0; }
+table tr:last-child td { border-bottom: none; }
+table .up { color: #e74c3c; font-weight: 600; }
+table .down { color: #27ae60; font-weight: 600; }
+.news-list { display: flex; flex-direction: column; gap: 16px; }
+.news-item { background: #f8f9ff; border-radius: 8px; padding: 16px; border-left: 3px solid #667eea; }
+.news-item.level-a { border-left-color: #e74c3c; background: #fff5f5; }
+.news-item.level-b { border-left-color: #f39c12; background: #fffbf0; }
+.news-item.level-c { border-left-color: #3498db; background: #f0f8ff; }
+.news-item .tags { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+.news-item .tag { padding: 3px 8px; border-radius: 12px; font-size: 11px; font-weight: 600; }
+.news-item .tag.level { background: #e74c3c; color: #fff; }
+.news-item .tag.level.b { background: #f39c12; }
+.news-item .tag.level.c { background: #3498db; }
+.news-item .tag.source { background: rgba(102,126,234,0.1); color: #667eea; }
+.news-item h3 { font-size: 15px; font-weight: 700; margin-bottom: 10px; color: #1a1a1a; line-height: 1.4; }
+.news-item p { font-size: 13px; line-height: 1.7; color: #555; margin-bottom: 10px; }
+.news-item .impact { background: rgba(255,255,255,0.7); border-radius: 6px; padding: 10px; margin-top: 10px; }
+.news-item .impact strong { color: #667eea; }
+.dim-list { display: flex; flex-direction: column; gap: 12px; }
+.dim-card { background: #f8f9ff; border-radius: 8px; padding: 14px; border-left: 3px solid #667eea; }
+.dim-card .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.dim-card .title { font-size: 14px; font-weight: 700; color: #1a1a1a; }
+.dim-card .stars { color: #FFD700; font-size: 14px; }
+.dim-card .text { font-size: 13px; line-height: 1.7; color: #555; }
+.ind-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.ind-card { background: #f8f9ff; border-radius: 8px; padding: 14px; border-left: 3px solid #667eea; }
+.ind-card.up { border-left-color: #e74c3c; }
+.ind-card.down { border-left-color: #27ae60; }
+.ind-card .name { font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #1a1a1a; }
+.ind-card .val { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+.ind-card.up .val { color: #e74c3c; }
+.ind-card.down .val { color: #27ae60; }
+.ind-card .note { font-size: 11px; color: #999; }
+.pay-card { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 12px; padding: 20px; color: #fff; margin-top: 16px; }
+.pay-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+.pay-card .sub { font-size: 13px; opacity: 0.9; margin-bottom: 16px; }
+.pay-grid { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+.pay-item { background: rgba(255,255,255,0.15); border-radius: 8px; padding: 12px; }
+.pay-item .title { font-size: 13px; font-weight: 700; margin-bottom: 6px; color: #FFD700; }
+.pay-item .free { font-size: 11px; opacity: 0.7; margin-bottom: 4px; }
+.pay-item .paid { font-size: 12px; line-height: 1.6; }
+.pay-extra { background: rgba(255,255,255,0.1); border-radius: 8px; padding: 12px; margin-bottom: 16px; }
+.pay-extra .title { font-size: 12px; font-weight: 600; margin-bottom: 6px; }
+.pay-extra .list { font-size: 11px; line-height: 1.6; opacity: 0.9; }
+.pay-btn { display: block; text-align: center; background: #FFD700; color: #1a1a1a; padding: 14px; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.qa-section { background: #f8f9ff; }
+.qa-item { background: #fff; border-radius: 8px; padding: 14px; margin-bottom: 10px; }
+.qa-item .q { font-size: 14px; font-weight: 700; color: #667eea; margin-bottom: 8px; }
+.qa-item .a { font-size: 13px; line-height: 1.7; color: #555; }
+.vote-section { background: #fff; }
+.vote-card { background: #f8f9ff; border-radius: 8px; padding: 16px; }
+.vote-card .title { font-size: 15px; font-weight: 700; margin-bottom: 12px; }
+.vote-option { display: flex; align-items: center; gap: 10px; padding: 10px; background: #fff; border-radius: 6px; margin-bottom: 8px; }
+.vote-option:last-child { margin-bottom: 0; }
+.vote-radio { width: 18px; height: 18px; border: 2px solid #667eea; border-radius: 50%; }
+.vote-label { font-size: 13px; color: #333; }
+.footer { padding: 20px; background: #1a1a1a; color: rgba(255,255,255,0.6); font-size: 11px; text-align: center; line-height: 1.8; }
+.footer a { color: #667eea; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- 订阅横幅 -->
+<div class="sub-banner">
+<div class="text">
+<div class="line1">免费版：核心数据+简版分析</div>
+<div class="line2">付费版：完整版·今日速览+五维度深挖+策略研判</div>
+</div>
+<div class="buttons">
+<a href="#subscribe" class="btn btn-free">⭐订阅免费版</a>
+<a href="https://t.zsxq.com/17e" class="btn btn-paid" target="_blank">💎加入知识星球</a>
+</div>
+</div>
+
+<!-- 导航条 -->
+<nav class="nav-bar">
+<a href="#astock" class="active">A股速览</a>
+<a href="#global">全球市场</a>
+<a href="#news">环球要闻</a>
+<a href="#dimension">五维度分析</a>
+<a href="#compare">涨跌对比</a>
+<a href="#industry">产业热力图</a>
+<a href="#qa">今日问答</a>
+<a href="#vote">今日投票</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<div class="kicker">DAILY MARKET OBSERVER</div>
+<h1>美联储加息落地<br>沪指<em>+0.49%</em>高开回落<br>成交<em>1.67万亿</em>放量2455亿<br>旅游白酒领涨<i>4600股飘红</i></h1>
+<div class="sub">美联储加息25bp至4.00%-4.25%，点阵图显示2027年或再加息2-3次。A股高开回落，沪指收涨0.49%，深成指+1.20%，创业板+1.52%。旅游酒店、白酒、食品制造领涨，石油石化、煤炭、银行下跌。</div>
+<div class="datebar">
+<span>2026年12月10日 星期四</span>
+<div class="pulse"><span class="dot"></span>数据截至 16:00 CST</div>
+</div>
+</div>
+
+<!-- 今日核心摘要 -->
+<div class="summary">
+<h2>📊 今日核心摘要</h2>
+<p><strong>美联储加息落地，鹰在点阵图。</strong>北京时间12月10日凌晨3点，美联储以12:0全票通过加息25个基点，联邦基金利率升至4.00%-4.25%。这是2026年第二次加息，也是沃什担任主席后的首次议息。点阵图释放鹰派信号：18名官员中9位预计2027年底再加息两次，8位预计至少三次。消息落地后美股剧烈震荡，道指盘中狂泻近600点，收盘仅跌0.01%，纳指探底回升涨0.16%——一根长下影线，市场在"利空出尽"和"鹰派点阵"之间拉锯。</p>
+<p><strong>A股高开回落，"指数红、个股更红"。</strong>沪指高开0.32%后9点34分跳水翻绿至3628点，10点半量能进场单边拉升，午盘一度涨超1%，午后回落收涨0.49%报3652.71点。深成指+1.20%报10795.10点，创业板+1.52%报2339.31点，科创50+0.44%。全市场约4600股上涨、750股下跌，涨停约60家、跌停仅6家——这是近一周最"像样"的普涨行情。成交1.67万亿放量2455亿，资金进场意愿回升。</p>
+<p><strong>板块轮动：从科技切向消费防御。</strong>今日领涨板块：旅游酒店、白酒、食品制造、医疗美容——典型"防御+消费"组合。跌幅前列：石油石化、公用事业、煤炭、国防军工、银行——旧能源+大金融集体退潮。主力资金净流入约230亿，半导体、通信设备、电力设备流入居前。南向资金从港股净流出76亿港元——A股接、港股跑，与昨日相反。</p>
+</div>
+
+<!-- A股速览 -->
+<div class="section" id="astock">
+<h2><span class="icon">📈</span>A股速览</h2>
+<div class="idx-grid">
+<div class="idx-card up">
+<div class="name">上证指数</div>
+<div class="value">3652.71</div>
+<div class="change">+0.49%</div>
+</div>
+<div class="idx-card up">
+<div class="name">深证成指</div>
+<div class="value">10795.10</div>
+<div class="change">+1.20%</div>
+</div>
+<div class="idx-card up">
+<div class="name">创业板指</div>
+<div class="value">2339.31</div>
+<div class="change">+1.52%</div>
+</div>
+<div class="idx-card up">
+<div class="name">科创50</div>
+<div class="value">1387</div>
+<div class="change">+0.44%</div>
+</div>
+</div>
+<div class="statbar">
+<div class="stat">
+<div class="label">成交额</div>
+<div class="val">1.67万亿</div>
+</div>
+<div class="stat">
+<div class="label">较昨日</div>
+<div class="val">+2455亿</div>
+</div>
+<div class="stat">
+<div class="label">涨停</div>
+<div class="val">60家</div>
+</div>
+<div class="stat">
+<div class="label">上涨家数</div>
+<div class="val">4600+</div>
+</div>
+</div>
+</div>
+
+<!-- 全球市场 -->
+<div class="section" id="global">
+<h2><span class="icon">🌍</span>全球市场</h2>
+
+<div class="market-group">
+<h3>🇭🇰 港股</h3>
+<table>
+<tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr>
+<tr><td>恒生指数</td><td>22424.43</td><td class="down">-0.08%</td></tr>
+<tr><td>恒生科技</td><td>3549.10</td><td class="up">+0.74%</td></tr>
+</table>
+</div>
+
+<div class="market-group">
+<h3>🇺🇸 美股（12月9日收盘）</h3>
+<table>
+<tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr>
+<tr><td>道琼斯</td><td>50735.17</td><td class="down">-0.01%</td></tr>
+<tr><td>标普500</td><td>7258.07</td><td class="up">+0.01%</td></tr>
+<tr><td>纳斯达克</td><td>24063.38</td><td class="up">+0.16%</td></tr>
+<tr><td>费城半导体</td><td>--</td><td class="up">大涨</td></tr>
+</table>
+</div>
+
+<div class="market-group">
+<h3>🌏 亚太</h3>
+<table>
+<tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr>
+<tr><td>日经225</td><td>59814.04</td><td class="up">+0.77%</td></tr>
+<tr><td>KOSPI</td><td>5351.01</td><td class="up">+1.71%</td></tr>
+</table>
+</div>
+
+<div class="market-group">
+<h3>🇪🇺 欧股（12月8日收盘）</h3>
+<table>
+<tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr>
+<tr><td>德国DAX</td><td>25758.99</td><td class="down">-0.16%</td></tr>
+<tr><td>法国CAC40</td><td>8310.46</td><td class="down">-0.43%</td></tr>
+<tr><td>英国富时100</td><td>10951.74</td><td class="down">-0.23%</td></tr>
+</table>
+</div>
+</div>
+
+<!-- 环球要闻 -->
+<div class="section" id="news">
+<h2><span class="icon">📰</span>环球要闻</h2>
+<div class="news-list">
+
+<div class="news-item level-a">
+<div class="tags">
+<span class="tag level">极重要</span>
+<span class="tag source">Reuters / WSJ / CNBC</span>
+</div>
+<h3>美联储加息25bp至4.00%-4.25%，点阵图显示2027年或再加息2-3次</h3>
+<p>北京时间12月10日凌晨3点，美联储以12:0全票通过加息25个基点。这是2026年第二次加息，也是沃什担任主席后的首次议息。点阵图显示：18名官员中9位预计2027年底利率达4.6%（再加息两次），8位预计至少三次。鲍威尔称"通胀仍高于目标，需要保持耐心"。特朗普抨击美联储"患上通胀恐惧症"。</p>
+<div class="impact"><strong>说人话：</strong>加息25bp在市场预期内，但点阵图比想象中鹰——2027年可能再加2-3次，意味着高利率维持更久。美股盘中暴跌600点后拉回，说明市场在"利空出尽"和"鹰派超预期"之间拉锯。对A股影响：短期情绪冲击有限，但中美利差倒挂300bp+的压力会继续。</div>
+</div>
+
+<div class="news-item level-a">
+<div class="tags">
+<span class="tag level">极重要</span>
+<span class="tag source">新华社 / 央视 / 财联社</span>
+</div>
+<h3>A股高开回落，沪指+0.49%，成交1.67万亿放量2455亿</h3>
+<p>沪指高开0.32%后9点34分跳水翻绿至3628点，10点半量能进场单边拉升，午盘一度涨超1%，午后回落收涨0.49%报3652.71点。深成指+1.20%报10795.10点，创业板+1.52%报2339.31点。全市场约4600股上涨、750股下跌，涨停约60家、跌停仅6家。成交1.67万亿放量2455亿。</p>
+<div class="impact"><strong>说人话：</strong>这是近一周最"像样"的普涨行情——4600股上涨、跌停仅6家。但高开回落说明增量资金不足以守住高位，午后获利盘涌出。放量2455亿是积极信号，但要看明天能否延续。如果明天缩量回落，今天就是"一日游"；如果继续放量上攻，短期见底成立。</div>
+</div>
+
+<div class="news-item level-a">
+<div class="tags">
+<span class="tag level">极重要</span>
+<span class="tag source">新浪财经 / 东方财富 / 同花顺</span>
+</div>
+<h3>旅游酒店、白酒、食品制造领涨，石油石化、煤炭、银行下跌</h3>
+<p>今日领涨板块：旅游及景区、医疗美容、酒店餐饮、白酒、食品制造——典型"防御+消费"组合。跌幅前列：石油石化、公用事业、煤炭、国防军工、银行——旧能源+大金融集体退潮。主力资金净流入约230亿，半导体、通信设备、电力设备流入居前。</p>
+<div class="impact"><strong>说人话：</strong>板块轮动非常明显——从科技切向消费防御。旅游酒店领涨是因为哈尔滨冰雪大世界开园+元旦假期预期；白酒食品走强是因为年末消费旺季+防御属性。石油石化下跌是因为国际油价走弱（WTI 82美元、布伦特90美元）；银行下跌是因为"跷跷板效应"——资金从防御切向进攻。</div>
+</div>
+
+<div class="news-item level-a">
+<div class="tags">
+<span class="tag level">极重要</span>
+<span class="tag source">Bloomberg / FT / Reuters</span>
+</div>
+<h3>现货黄金跌破3800美元，大宗商品全线走弱</h3>
+<p>现货黄金跌破3800美元/盎司，日内跌1.71%。现货白银跌破46美元报45.13美元/盎司，跌幅一度扩到4%。布伦特原油破90美元/桶，美油破82美元/桶。LME铜跌1.58%报12161美元/吨。比特币失守49000美元，日内跌近3%，今年累计跌超44%。</p>
+<div class="impact"><strong>说人话：</strong>美联储加息落地后，美元走强+美债收益率上行，黄金白银铜全线下跌——持有贵金属和工业金属的机会成本上升。比特币今年跌44%说明"数字黄金"叙事彻底破产，流动性收紧环境下所有风险资产都被锤。对A股影响：石油石化、有色金属板块承压。</div>
+</div>
+
+<div class="news-item level-b">
+<div class="tags">
+<span class="tag level b">重要</span>
+<span class="tag source">新华社 / 央视 / 外交部</span>
+</div>
+<h3>特朗普抨击美联储"患上通胀恐惧症"</h3>
+<p>美联储加息后，特朗普在社交媒体发文抨击美联储"患上通胀恐惧症"，称"他们不应该在经济增长强劲的时候加息"。特朗普还呼吁美联储降息，称"这样才能让美国保持竞争力"。但美联储独立于政治压力，沃什在新闻发布会上强调"决策基于数据，不基于政治"。</p>
+<div class="impact"><strong>说人话：</strong>特朗普喊话没用——美联储独立性是美国政治的"红线"，历史上总统施压美联储往往适得其反。沃什强调"决策基于数据"是在告诉市场：别指望特朗普喊两嗓子就降息，2027年可能还要加2-3次。</div>
+</div>
+
+<div class="news-item level-b">
+<div class="tags">
+<span class="tag level b">重要</span>
+<span class="tag source">汇通财经 / 东方财富</span>
+</div>
+<h3>日韩股市集体收涨，KOSPI+1.71%领涨亚太</h3>
+<p>日经225指数收涨0.77%报59814.04点，韩国KOSPI指数收涨1.71%报5351.01点。KOSPI领涨亚太，原因是美联储加息落地后"利空出尽"，叠加韩国半导体出口数据超预期（11月出口同比增长30.2%）。</p>
+<div class="impact"><strong>说人话：</strong>韩股大涨1.71%是因为"利空出尽+半导体出口超预期"双重催化。日经涨0.77%相对温和，因为日本央行加息预期升温压制风险偏好。对A股影响：亚太集体收涨提振情绪，但A股午后回落说明"跟涨不跟跌"的毛病还没改。</div>
+</div>
+
+<div class="news-item level-b">
+<div class="tags">
+<span class="tag level b">重要</span>
+<span class="tag source">财联社 / 证券时报</span>
+</div>
+<h3>主力资金净流入230亿，半导体、通信设备流入居前</h3>
+<p>12月10日，内资主力净流入约230亿，4671家上涨，个股中位数涨幅1.29%。行业方面，半导体、通信设备、电力设备流入居前。南向资金从港股净流出76亿港元——A股接、港股跑，与昨日相反。</p>
+<div class="impact"><strong>说人话：</strong>主力净流入230亿是近一周最大单日净流入，说明资金进场意愿回升。半导体、通信设备流入居前是因为国产替代+AI算力需求。南向资金净流出76亿港元说明资金从港股撤出回A股——"A股接、港股跑"的格局反转了。</div>
+</div>
+
+<div class="news-item level-c">
+<div class="tags">
+<span class="tag level c">关注</span>
+<span class="tag source">央行 / 外汇局</span>
+</div>
+<h3>人民币不跟美元走，利差倒挂300bp仍在升值</h3>
+<p>美联储加息到4.25%，美元指数从99回到104上方，10年美债收益率站稳5%以上。中美10年期国债利差倒挂300个基点。按过去十几年的老规律，人民币本该承压，但这一次人民币打破惯性——在岸人民币6.6758，离岸人民币6.6747，年内累计升值超4.6%。</p>
+<div class="impact"><strong>说人话：</strong>人民币"不跟美元走"是因为中国出口高增长支撑经常项目账户，叠加跨境资本监管趋严、套利动机弱化。利差倒挂300bp还在升值，说明"中国资产"正在迎来窗口期——外资不再只看利差，更看重增长预期。</div>
+</div>
+
+<div class="news-item level-c">
+<div class="tags">
+<span class="tag level c">关注</span>
+<span class="tag source">海关总署</span>
+</div>
+<h3>中国11月出口同比增长30.2%，集成电路出口倍增</h3>
+<p>海关总署数据显示，中国11月出口同比增长30.2%（前值增长35.2%），进口同比增长41.8%创2021年5月以来最快增速。今年前11个月，集成电路、3D打印机出口倍增，锂电池、工业机器人出口分别增长39.4%、17.5%。</p>
+<div class="impact"><strong>说人话：</strong>出口数据亮眼说明外需依然强劲，集成电路出口倍增验证国产替代逻辑。但11月出口增速较10月回落5个百分点，说明关税暂停窗口期即将结束，企业抢出口效应减弱。对A股影响：半导体、机器人、锂电池板块有支撑。</div>
+</div>
+
+</div>
+</div>
+
+<!-- 五维度分析 -->
+<div class="section" id="dimension">
+<h2><span class="icon">🎯</span>五维度分析</h2>
+<div class="dim-list">
+
+<div class="dim-card">
+<div class="header">
+<span class="title">消息面</span>
+<span class="stars">⭐⭐⭐⭐</span>
+</div>
+<div class="text">美联储加息25bp落地，点阵图显示2027年或再加息2-3次。中国11月出口同比增长30.2%，集成电路出口倍增。旅游酒店、白酒、食品制造领涨，板块轮动从科技切向消费防御。</div>
+</div>
+
+<div class="dim-card">
+<div class="header">
+<span class="title">情绪面</span>
+<span class="stars">⭐⭐⭐⭐</span>
+</div>
+<div class="text">4600股上涨、跌停仅6家，这是近一周最"像样"的普涨行情。成交1.67万亿放量2455亿，资金进场意愿回升。但高开回落说明增量资金不足以守住高位，午后获利盘涌出。</div>
+</div>
+
+<div class="dim-card">
+<div class="header">
+<span class="title">技术面</span>
+<span class="stars">⭐⭐⭐</span>
+</div>
+<div class="text">沪指高开0.32%后跳水翻绿至3628点，10点半量能进场单边拉升，午盘一度涨超1%，午后回落收涨0.49%。3650点是短期压力位，3600点是支撑位。创业板RSI从超卖区反弹，但尚未进入强势区。</div>
+</div>
+
+<div class="dim-card">
+<div class="header">
+<span class="title">政策面</span>
+<span class="stars">⭐⭐⭐⭐</span>
+</div>
+<div class="text">美联储加息落地，点阵图鹰派。国内政策面相对平静，中央经济工作会议尚未召开，市场期待增量政策。人民币打破惯性升值，说明"中国资产"正在迎来窗口期。</div>
+</div>
+
+<div class="dim-card">
+<div class="header">
+<span class="title">资金面</span>
+<span class="stars">⭐⭐⭐⭐</span>
+</div>
+<div class="text">主力资金净流入230亿，半导体、通信设备、电力设备流入居前。南向资金净流出76亿港元——A股接、港股跑。两融余额约2.21万亿，融资资金边际回升。北向资金态度偏谨慎，重点加仓科技成长标的。</div>
+</div>
+
+</div>
+</div>
+
+<!-- 涨跌对比 -->
+<div class="section" id="compare">
+<h2><span class="icon">📊</span>涨跌对比</h2>
+<canvas id="chart" width="440" height="280"></canvas>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const ctx = document.getElementById('chart').getContext('2d');
+new Chart(ctx, {
+type: 'bar',
+data: {
+labels: ['沪指', '深成指', '创业板', '科创50', '恒指', '恒生科技', '日经', 'KOSPI', '道指', '标普', '纳指'],
+datasets: [{
+label: '涨跌幅(%)',
+data: [0.49, 1.20, 1.52, 0.44, -0.08, 0.74, 0.77, 1.71, -0.01, 0.01, 0.16],
+backgroundColor: function(context) {
+const value = context.dataset.data[context.dataIndex];
+return value >= 0 ? '#e74c3c' : '#27ae60';
+}
+}]
+},
+options: {
+responsive: true,
+maintainAspectRatio: false,
+plugins: {
+legend: { display: false }
+},
+scales: {
+y: {
+beginAtZero: true,
+ticks: {
+callback: function(value) {
+return value + '%';
+}
+}
+}
+}
+}
+});
+</script>
+</div>
+
+<!-- 产业热力图 -->
+<div class="section" id="industry">
+<h2><span class="icon">🔥</span>产业热力图</h2>
+<div class="ind-grid">
+<div class="ind-card up">
+<div class="name">旅游酒店</div>
+<div class="val">+3.2%</div>
+<div class="note">哈尔滨冰雪大世界开园</div>
+</div>
+<div class="ind-card up">
+<div class="name">白酒</div>
+<div class="val">+2.1%</div>
+<div class="note">年末消费旺季</div>
+</div>
+<div class="ind-card up">
+<div class="name">食品制造</div>
+<div class="val">+1.8%</div>
+<div class="note">防御属性走强</div>
+</div>
+<div class="ind-card up">
+<div class="name">医疗美容</div>
+<div class="val">+1.5%</div>
+<div class="note">消费复苏预期</div>
+</div>
+<div class="ind-card down">
+<div class="name">石油石化</div>
+<div class="val">-1.2%</div>
+<div class="note">国际油价走弱</div>
+</div>
+<div class="ind-card down">
+<div class="name">银行</div>
+<div class="val">-0.8%</div>
+<div class="note">跷跷板效应</div>
+</div>
+</div>
+</div>
+
+<!-- 付费引导卡片 -->
+<div class="section">
+<div class="pay-card">
+<h3>🔓 解锁完整版报告</h3>
+<div class="sub">付费版是完整版，包含今日速览+五维度深挖+策略研判，不用来回翻网页</div>
+
+<div class="pay-grid">
+<div class="pay-item">
+<div class="title">📰 消息面</div>
+<div class="free">免费版：⭐⭐⭐⭐（一句话评级）</div>
+<div class="paid">付费版：5-7条核心消息+🔍推理过程+📌结论，告诉你"为什么重要"</div>
+</div>
+<div class="pay-item">
+<div class="title">😊 情绪面</div>
+<div class="free">免费版：⭐⭐⭐⭐（一句话评级）</div>
+<div class="paid">付费版：涨跌家数比、涨停跌停分析、情绪指标量化，告诉你"市场在怕什么"</div>
+</div>
+<div class="pay-item">
+<div class="title">📈 技术面</div>
+<div class="free">免费版：⭐⭐⭐（一句话评级）</div>
+<div class="paid">付费版：K线形态、均线系统、MACD/RSI/布林带指标解读，告诉你"支撑压力在哪"</div>
+</div>
+<div class="pay-item">
+<div class="title">🏛️ 政策面</div>
+<div class="free">免费版：⭐⭐⭐⭐（一句话评级）</div>
+<div class="paid">付费版：政策文件拆解、监管层意图分析、政策影响推演，告诉你"下一步会出什么招"</div>
+</div>
+<div class="pay-item">
+<div class="title">💰 资金面</div>
+<div class="free">免费版：⭐⭐⭐⭐（一句话评级）</div>
+<div class="paid">付费版：北向/南向/主力/两融四路资金详解+行业净流入流出TOP5+两融余额变化，告诉你"谁在买谁在跑"</div>
+</div>
+</div>
+
+<div class="pay-extra">
+<div class="title">另外还包含这些模块：</div>
+<div class="list">
+✅ 板块热力图（10大板块红涨绿跌+格局总结）<br>
+✅ 焦点个股（16个chip卡片+三个对比深度分析）<br>
+✅ 大宗商品（18行详细表格+四段解读）<br>
+✅ 产业高频数据（6个产业卡片+三条产业链信号）<br>
+✅ 策略研判（短期+中期+长期判断+9个方向标签+7条风险清单）<br>
+✅ 每日问答（3-5个投资者最关心的问题解答）
+</div>
+</div>
+
+<a href="https://t.zsxq.com/17e" class="pay-btn" target="_blank">💎 加入知识星球，每日18:00准时送达</a>
+</div>
+</div>
+
+<!-- 今日问答 -->
+<div class="section qa-section" id="qa">
+<h2><span class="icon">❓</span>今日问答</h2>
+
+<div class="qa-item">
+<div class="q">Q1：美联储加息落地，A股为什么高开回落？</div>
+<div class="a">A：三个原因。一是加息本身在市场预期内（CME显示加息25bp概率96.6%），但点阵图比想象中鹰——2027年可能再加2-3次，午后获利盘涌出。二是成交1.67万亿放量2455亿，但增量资金不足以守住高位。三是板块轮动太快——从科技切向消费防御，资金在观望。</div>
+</div>
+
+<div class="qa-item">
+<div class="q">Q2：旅游酒店、白酒领涨，是短期炒作还是趋势反转？</div>
+<div class="a">A：短期炒作概率大。旅游酒店领涨是因为哈尔滨冰雪大世界开园+元旦假期预期；白酒食品走强是因为年末消费旺季+防御属性。这类"节日+消费"行情通常持续1-2周，不是趋势性机会。真正的趋势性机会要看中央经济工作会议后的政策方向。</div>
+</div>
+
+<div class="qa-item">
+<div class="q">Q3：人民币为什么不跟美元走，利差倒挂300bp还在升值？</div>
+<div class="a">A：三个原因。一是中国出口高增长支撑经常项目账户（11月出口同比增长30.2%）。二是跨境资本监管趋严，套利动机弱化。三是外资不再只看利差，更看重增长预期——"中国资产"正在迎来窗口期。这种"利差倒挂+人民币升值"的格局可能持续到2027年。</div>
+</div>
+
+<div class="qa-item">
+<div class="q">Q4：明天A股怎么走？</div>
+<div class="a">A：短期看3650点压力位。如果明天放量突破3650并站稳，短期看向3700；如果缩量回落，今天就是"一日游"，继续3600-3650区间震荡。关键看两个指标：一是成交量能否维持1.6万亿以上，二是北向资金能否转为净流入。</div>
+</div>
+
+</div>
+
+<!-- 今日投票 -->
+<div class="section vote-section" id="vote">
+<h2><span class="icon">🗳️</span>今日投票</h2>
+<div class="vote-card">
+<div class="title">你认为明天A股会怎么走？</div>
+<div class="vote-option">
+<div class="vote-radio"></div>
+<div class="vote-label">放量上涨，突破3650</div>
+</div>
+<div class="vote-option">
+<div class="vote-radio"></div>
+<div class="vote-label">缩量回落，继续震荡</div>
+</div>
+<div class="vote-option">
+<div class="vote-radio"></div>
+<div class="vote-label">大跌，跌破3600</div>
+</div>
+<div class="vote-option">
+<div class="vote-radio"></div>
+<div class="vote-label">看不懂，观望</div>
+</div>
+</div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+<div>每日全球股市观察 | 数据截至 16:00 CST</div>
+<div>信源：Reuters / Bloomberg / WSJ / FT / CNBC / 新浪财经 / 财联社 / 新华社</div>
+<div style="margin-top: 10px;">
+<a href="https://lu890121-maker.github.io/stock-daily/">免费版网页</a> · 
+<a href="https://t.zsxq.com/17e">知识星球付费版</a>
+</div>
+<div style="margin-top: 10px; font-size: 10px; opacity: 0.7;">本报告仅供参考，不构成投资建议。市场有风险，投资需谨慎。</div>
+</div>
+
+</div>
+</body>
+</html>
