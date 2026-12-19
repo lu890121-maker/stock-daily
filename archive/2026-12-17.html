@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日全球股市观察 | 2026年12月17日</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f5f7fa; color: #1a1a1a; line-height: 1.6; }
+.container { max-width: 480px; margin: 0 auto; background: #fff; }
+.sub-banner { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; }
+.sub-banner .text { flex: 1; }
+.sub-banner .text .line1 { font-size: 13px; color: rgba(255,255,255,0.9); margin-bottom: 4px; }
+.sub-banner .text .line2 { font-size: 12px; color: rgba(255,255,255,0.75); }
+.sub-banner .buttons { display: flex; gap: 8px; }
+.sub-banner .btn { padding: 8px 14px; border-radius: 20px; font-size: 12px; font-weight: 600; text-decoration: none; transition: all 0.2s; }
+.sub-banner .btn-free { background: rgba(255,255,255,0.2); color: #fff; border: 1px solid rgba(255,255,255,0.3); }
+.sub-banner .btn-paid { background: #FFD700; color: #1a1a1a; }
+.nav-bar { background: #fff; border-bottom: 1px solid #e8e8e8; display: flex; overflow-x: auto; white-space: nowrap; padding: 0 10px; position: sticky; top: 0; z-index: 100; }
+.nav-bar a { display: inline-block; padding: 14px 12px; color: #666; text-decoration: none; font-size: 13px; font-weight: 500; border-bottom: 2px solid transparent; }
+.nav-bar a.active { color: #667eea; border-bottom-color: #667eea; }
+.hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; padding: 32px 24px; }
+.hero .kicker { font-size: 11px; letter-spacing: 2px; opacity: 0.8; margin-bottom: 12px; text-transform: uppercase; }
+.hero h1 { font-size: 24px; font-weight: 700; line-height: 1.4; margin-bottom: 16px; }
+.hero h1 em { color: #FFD700; font-style: normal; }
+.hero h1 i { color: #90EE90; font-style: normal; }
+.hero .sub { font-size: 14px; opacity: 0.9; margin-bottom: 20px; }
+.hero .datebar { display: flex; justify-content: space-between; align-items: center; font-size: 12px; opacity: 0.8; }
+.hero .pulse { display: flex; align-items: center; gap: 6px; }
+.hero .dot { width: 8px; height: 8px; background: #4ade80; border-radius: 50%; animation: pulse 2s infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+.summary { padding: 24px 20px; background: #f8f9ff; border-bottom: 1px solid #e8e8e8; }
+.summary h2 { font-size: 18px; font-weight: 700; margin-bottom: 16px; color: #1a1a1a; }
+.summary p { font-size: 14px; line-height: 1.8; color: #333; margin-bottom: 12px; }
+.summary p:last-child { margin-bottom: 0; }
+.summary strong { color: #667eea; }
+.section { padding: 24px 20px; border-bottom: 1px solid #e8e8e8; }
+.section h2 { font-size: 18px; font-weight: 700; margin-bottom: 16px; color: #1a1a1a; display: flex; align-items: center; gap: 8px; }
+.section .icon { font-size: 20px; }
+.idx-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 16px; }
+.idx-card { background: #f8f9ff; border-radius: 8px; padding: 12px 10px; text-align: center; }
+.idx-card .name { font-size: 11px; color: #666; margin-bottom: 6px; }
+.idx-card .value { font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+.idx-card .change { font-size: 13px; font-weight: 600; }
+.idx-card.up .value, .idx-card.up .change { color: #e74c3c; }
+.idx-card.down .value, .idx-card.down .change { color: #27ae60; }
+.statbar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.stat { background: #f8f9ff; border-radius: 6px; padding: 10px 8px; text-align: center; }
+.stat .label { font-size: 10px; color: #999; margin-bottom: 4px; }
+.stat .val { font-size: 14px; font-weight: 700; color: #1a1a1a; }
+.market-group { margin-bottom: 20px; }
+.market-group:last-child { margin-bottom: 0; }
+.market-group h3 { font-size: 14px; font-weight: 600; color: #667eea; margin-bottom: 12px; padding-left: 10px; border-left: 3px solid #667eea; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+table th { text-align: left; padding: 8px 10px; background: #f8f9ff; color: #666; font-weight: 600; font-size: 12px; border-bottom: 1px solid #e8e8e8; }
+table td { padding: 10px; border-bottom: 1px solid #f0f0f0; }
+table tr:last-child td { border-bottom: none; }
+table .up { color: #e74c3c; font-weight: 600; }
+table .down { color: #27ae60; font-weight: 600; }
+.hot { background: #fffbe6; }
+.news-list { display: flex; flex-direction: column; gap: 16px; }
+.news-item { background: #f8f9ff; border-radius: 8px; padding: 16px; border-left: 3px solid #667eea; }
+.news-item.level-a { border-left-color: #e74c3c; background: #fff5f5; }
+.news-item.level-b { border-left-color: #f39c12; background: #fffbf0; }
+.news-item.level-c { border-left-color: #3498db; background: #f0f8ff; }
+.news-item .tags { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+.news-item .tag { padding: 3px 8px; border-radius: 12px; font-size: 11px; font-weight: 600; }
+.news-item .tag.level { background: #e74c3c; color: #fff; }
+.news-item .tag.level.b { background: #f39c12; }
+.news-item .tag.level.c { background: #3498db; }
+.news-item .tag.source { background: rgba(102,126,234,0.1); color: #667eea; }
+.news-item h3 { font-size: 15px; font-weight: 700; margin-bottom: 10px; color: #1a1a1a; line-height: 1.4; }
+.news-item p { font-size: 13px; line-height: 1.7; color: #555; margin-bottom: 10px; }
+.news-item .impact { background: rgba(255,255,255,0.7); border-radius: 6px; padding: 10px; margin-top: 10px; }
+.news-item .impact strong { color: #667eea; }
+.dim-list { display: flex; flex-direction: column; gap: 12px; }
+.dim-card { background: #f8f9ff; border-radius: 8px; padding: 14px; border-left: 3px solid #667eea; }
+.dim-card .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.dim-card .title { font-size: 14px; font-weight: 700; color: #1a1a1a; }
+.dim-card .stars { color: #FFD700; font-size: 14px; }
+.dim-card .text { font-size: 13px; line-height: 1.7; color: #555; }
+.ind-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.ind-card { background: #f8f9ff; border-radius: 8px; padding: 14px; border-left: 3px solid #667eea; }
+.ind-card.up { border-left-color: #e74c3c; }
+.ind-card.down { border-left-color: #27ae60; }
+.ind-card .name { font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #1a1a1a; }
+.ind-card .val { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+.ind-card.up .val { color: #e74c3c; }
+.ind-card.down .val { color: #27ae60; }
+.ind-card .note { font-size: 11px; color: #999; }
+.chart-section { padding: 24px 20px; border-bottom: 1px solid #e8e8e8; }
+.chart-section h2 { font-size: 18px; font-weight: 700; margin-bottom: 16px; color: #1a1a1a; display: flex; align-items: center; gap: 8px; }
+.pay-card { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 12px; padding: 20px; color: #fff; margin-top: 16px; }
+.pay-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+.pay-card .sub { font-size: 13px; opacity: 0.9; margin-bottom: 16px; }
+.pay-grid { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+.pay-item { background: rgba(255,255,255,0.15); border-radius: 8px; padding: 12px; }
+.pay-item .title { font-size: 13px; font-weight: 700; margin-bottom: 6px; color: #FFD700; }
+.pay-item .free { font-size: 11px; opacity: 0.7; margin-bottom: 4px; }
+.pay-item .paid { font-size: 12px; line-height: 1.6; }
+.pay-extra { background: rgba(255,255,255,0.1); border-radius: 8px; padding: 12px; margin-bottom: 16px; }
+.pay-extra .title { font-size: 12px; font-weight: 600; margin-bottom: 6px; }
+.pay-extra .list { font-size: 11px; line-height: 1.6; opacity: 0.9; }
+.pay-btn { display: block; text-align: center; background: #FFD700; color: #1a1a1a; padding: 14px; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.qa-section { background: #f8f9ff; }
+.qa-item { background: #fff; border-radius: 8px; padding: 14px; margin-bottom: 10px; }
+.qa-item .q { font-size: 14px; font-weight: 700; color: #667eea; margin-bottom: 8px; }
+.qa-item .a { font-size: 13px; line-height: 1.7; color: #555; }
+.vote-section { background: #fff; }
+.vote-card { background: #f8f9ff; border-radius: 8px; padding: 16px; }
+.vote-card .title { font-size: 15px; font-weight: 700; margin-bottom: 12px; }
+.vote-option { display: flex; align-items: center; gap: 10px; padding: 10px; background: #fff; border-radius: 6px; margin-bottom: 8px; }
+.vote-option:last-child { margin-bottom: 0; }
+.vote-radio { width: 18px; height: 18px; border: 2px solid #667eea; border-radius: 50%; }
+.vote-label { font-size: 13px; color: #333; }
+.footer { padding: 20px; background: #1a1a1a; color: rgba(255,255,255,0.6); font-size: 11px; text-align: center; line-height: 1.8; }
+.footer a { color: #667eea; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- 订阅横幅 -->
+<div class="sub-banner">
+<div class="text">
+<div class="line1">免费版：核心数据+简版分析</div>
+<div class="line2">付费版：完整版·今日速览+五维度深挖+策略研判</div>
+</div>
+<div class="buttons">
+<a href="#subscribe" class="btn btn-free">⭐订阅免费版</a>
+<a href="https://t.zsxq.com/17e" class="btn btn-paid" target="_blank">💎加入知识星球</a>
+</div>
+</div>
+
+<!-- 导航条 -->
+<nav class="nav-bar">
+<a href="#astock" class="active">A股速览</a>
+<a href="#global">全球市场</a>
+<a href="#news">环球要闻</a>
+<a href="#dimension">五维度分析</a>
+<a href="#compare">涨跌对比</a>
+<a href="#industry">产业热力图</a>
+<a href="#qa">今日问答</a>
+<a href="#vote">今日投票</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<div class="kicker">DAILY MARKET OBSERVER</div>
+<h1>沪指<em>三连跌</em>2700股上涨<br>机器人<i>涨停潮</i>网络安全爆发<br>费半<em>+6%</em>英伟达止跌反弹<br>成交<em>1.35万亿</em>缩量503亿</h1>
+<div class="sub">A股成交1.35万亿缩量503亿，沪指-0.17%三连跌，但2700+股上涨、涨停50家——"指数弱但广度不差"。人形机器人/消费电子/网络安全多线涨停潮，电科网安14天7板成市场最高标。隔夜费半+6%英伟达止跌反弹，存储股集体走强。A股科技方向从"光模块独撑"扩散到"多线开花"。</div>
+<div class="datebar">
+<span>2026年12月17日 星期四</span>
+<div class="pulse"><span class="dot"></span>数据截至 16:00 CST</div>
+</div>
+</div>
+
+<!-- 今日核心摘要 -->
+<div class="summary">
+<h2>📊 今日核心摘要</h2>
+<p><strong>沪指三连跌但2700股上涨——"指数弱、个股强"的结构性行情。</strong>沪指-0.17%报3616.04，深成指+0.07%报10813.23，创业板+0.31%报2366.47，科创50-0.27%。成交1.35万亿缩量503亿，2700+股上涨，涨停50家/跌停23家。指数弱但市场广度并不差——赚钱效应回升到50%以上。</p>
+<p><strong>人形机器人/消费电子/网络安全多线涨停潮。</strong>机器人产业链：襄阳轴承、北特科技、秦安股份、天龙股份、金杨精密、鹿山新材等涨停，覆盖减速器/丝杠/电机全产业链。消费电子：惠威科技涨停。网络安全：电科网安14天7板、中安科、太极股份、美格智能、海能达、东方通信涨停。资金从"光模块独撑"扩散到"多线开花"。</p>
+<p><strong>隔夜费半+6%英伟达止跌反弹。</strong>道指+0.43%报47916.42，标普+1.17%报6974.08，纳指+1.48%报23448.50。费城半导体指数大涨近6%——闪迪+11.87%、SK海力士+9.27%、AMD+9.30%、Arm+9.17%、美光+7.87%。英伟达止跌反弹，存储股集体走强。A股科技方向情绪提振。</p>
+</div>
+
+<!-- A股速览 -->
+<div class="section" id="astock">
+<h2><span class="icon">📈</span>A股速览</h2>
+<div class="idx-grid">
+<div class="idx-card down">
+<div class="name">上证指数</div>
+<div class="value">3616.04</div>
+<div class="change">-0.17%</div>
+</div>
+<div class="idx-card up">
+<div class="name">深证成指</div>
+<div class="value">10813.23</div>
+<div class="change">+0.07%</div>
+</div>
+<div class="idx-card up">
+<div class="name">创业板指</div>
+<div class="value">2366.47</div>
+<div class="change">+0.31%</div>
+</div>
+<div class="idx-card down">
+<div class="name">科创50</div>
+<div class="value">1340.12</div>
+<div class="change">-0.27%</div>
+</div>
+</div>
+<div class="statbar">
+<div class="stat">
+<div class="label">成交额</div>
+<div class="val">1.35万亿</div>
+</div>
+<div class="stat">
+<div class="label">较昨日</div>
+<div class="val">-503亿</div>
+</div>
+<div class="stat">
+<div class="label">涨停</div>
+<div class="val">50家</div>
+</div>
+<div class="stat">
+<div class="label">上涨家数</div>
+<div class="val">2700+家</div>
+</div>
+</div>
+</div>
+
+<!-- 全球市场 -->
+<div class="section" id="global">
+<h2><span class="icon">🌍</span>全球市场</h2>
+
+<div class="market-group">
+<h3>🇭🇰 港股 · 12月17日收盘</h3>
+<table>
+<tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr>
+<tr class="hot"><td>恒生指数</td><td>21872.67</td><td class="down">-0.38%</td></tr>
+<tr><td>恒生科技</td><td>3553.97</td><td class="down">-0.08%</td></tr>
+<tr><td>国企指数</td><td>7472.74</td><td class="down">-0.20%</td></tr>
+</table>
+<p style="font-size:11px;color:#999;margin-top:8px;">恒指连续第三个交易日走低。智谱+7%、MINIMAX+5%逆势走强。大金融板块回暖，银行股/保险股上涨。存储半导体/光通信/PCB全天活跃。</p>
+</div>
+
+<div class="market-group">
+<h3>🇺🇸 美股 · 12月16日收盘（隔夜）</h3>
+<table>
+<tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr>
+<tr class="hot"><td>道琼斯</td><td>47916.42</td><td class="up">+0.43%</td></tr>
+<tr class="hot"><td>标普500</td><td>6974.08</td><td class="up">+1.17%</td></tr>
+<tr class="hot"><td>纳斯达克</td><td>23448.50</td><td class="up">+1.48%</td></tr>
+<tr class="hot"><td>费城半导体</td><td>—</td><td class="up">+6%</td></tr>
+</table>
+<p style="font-size:11px;color:#999;margin-top:8px;">费半大涨近6%——闪迪+11.87%、SK海力士+9.27%、AMD+9.30%、美光+7.87%。英伟达止跌反弹。存储/算力芯片强势领涨。</p>
+</div>
+
+<div class="market-group">
+<h3>🇯🇵🇰🇷 亚太 · 12月17日收盘</h3>
+<table>
+<tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr>
+<tr><td>日经225</td><td>—</td><td class="up">涨</td></tr>
+<tr><td>KOSPI</td><td>—</td><td class="up">涨</td></tr>
+</table>
+</div>
+
+<div class="market-group">
+<h3>🇪🇺 欧股 · 12月17日收盘</h3>
+<table>
+<tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr>
+<tr><td>德国DAX</td><td>—</td><td class="up">涨</td></tr>
+<tr><td>法国CAC40</td><td>—</td><td class="up">涨</td></tr>
+<tr><td>英国富时100</td><td>—</td><td class="up">涨</td></tr>
+</table>
+</div>
+</div>
+
+<!-- 环球要闻 -->
+<div class="section" id="news">
+<h2><span class="icon">📰</span>环球要闻 · 9条</h2>
+<div class="news-list">
+
+<div class="news-item level-a">
+<div class="tags">
+<span class="tag level">极重要</span>
+<span class="tag source">东方财富 / 财联社 / Wind</span>
+</div>
+<h3>人形机器人/消费电子/网络安全多线涨停潮：电科网安14天7板</h3>
+<p>机器人产业链：襄阳轴承、北特科技、秦安股份、天龙股份、金杨精密、鹿山新材等涨停，覆盖减速器/丝杠/电机全产业链。消费电子：惠威科技涨停。网络安全：电科网安14天7板成市场最高标，中安科、太极股份、美格智能、海能达、东方通信涨停。50股涨停封板率62.5%。</p>
+<div class="impact"><strong>说人话：</strong>从昨天"光模块独撑"到今天"多线开花"——资金开始扩散了。机器人/消费电子/网络安全三条线同时涨停潮，说明科技方向情绪回暖。电科网安14天7板是市场最高标——只要它不倒，短线情绪就不会崩。</div>
+</div>
+
+<div class="news-item level-a">
+<div class="tags">
+<span class="tag level">极重要</span>
+<span class="tag source">华尔街见闻 / Bloomberg / CNBC</span>
+</div>
+<h3>隔夜费半+6%英伟达止跌反弹：存储股集体走强</h3>
+<p>费城半导体指数大涨近6%——闪迪+11.87%、SK海力士+9.27%、AMD+9.30%、Arm+9.17%、美光+7.87%。英伟达止跌反弹。存储/算力芯片强势领涨。道指+0.43%报47916.42，标普+1.17%报6974.08，纳指+1.48%报23448.50。</p>
+<div class="impact"><strong>说人话：</strong>费半+6%是近几个月最大单日涨幅——英伟达止跌+存储股暴涨=市场对"AI硬件"的信仰回来了。A股存储/半导体今天跟涨——兆易创新/北京君正等存储概念走强。</div>
+</div>
+
+<div class="news-item level-a">
+<div class="tags">
+<span class="tag level">极重要</span>
+<span class="tag source">新华社 / Reuters</span>
+</div>
+<h3>WTI原油+4.05%报81.51美元，布伦特+4.04%报89.66美元</h3>
+<p>国际油价显著上涨。WTI原油+4.05%报81.51美元/桶，布伦特+4.04%报89.66美元/桶——霍尔木兹海峡油轮遇袭+阿联酋减产预期+冬季需求旺季。油价突破80美元心理关口。</p>
+<div class="impact"><strong>说人话：</strong>油价破80是重要信号——如果继续涨到85以上，石油石化板块受益但全球通胀压力加大。A股石油石化今天跟涨——中国石油/中国石化走强。</div>
+</div>
+
+<div class="news-item level-a">
+<div class="tags">
+<span class="tag level">极重要</span>
+<span class="tag source">东方财富 / Wind</span>
+</div>
+<h3>沪指三连跌但2700股上涨——"指数弱、个股强"的结构性行情</h3>
+<p>沪指-0.17%三连跌，但2700+股上涨、涨停50家——赚钱效应回升到50%以上。成交1.35万亿缩量503亿——增量资金追高意愿不足，但存量资金在活跃。科创50-0.27%偏弱，创业板+0.31%相对强势。</p>
+<div class="impact"><strong>说人话：</strong>沪指三连跌看着吓人，但2700股上涨说明钱没跑只是换方向。缩量503亿但涨停50家——"缩量也能赚钱"。关键是方向：机器人/消费电子/网络安全是今天的钱。</div>
+</div>
+
+<div class="news-item level-b">
+<div class="tags">
+<span class="tag level b">重要</span>
+<span class="tag source">香港交易所 / Wind</span>
+</div>
+<h3>恒指-0.38%连续第三日走低：智谱+7%、MINIMAX+5%逆势走强</h3>
+<p>恒生指数-0.38%报21872.67连续第三日走低，恒生科技-0.08%报3553.97。智谱+7%、MINIMAX+5%逆势走强——AI大模型方向资金仍在。大金融板块回暖，银行股/保险股上涨。存储半导体/光通信/PCB全天活跃。</p>
+<div class="impact"><strong>说人话：</strong>恒指三连跌但跌幅收窄——外资在观望不是跑路。智谱/MINIMAX逆势走强说明"AI应用"比"AI硬件"更抗跌。A股机器人/网络安全今天涨停潮，港股科技也在跟。</div>
+</div>
+
+<div class="news-item level-b">
+<div class="tags">
+<span class="tag level b">重要</span>
+<span class="tag source">中国银行 / 外汇交易中心</span>
+</div>
+<h3>美元指数106.07，人民币中间价6.7087下调26基点</h3>
+<p>美元指数106.07（-0.45%）。人民币中间价6.7087下调26基点——从昨日高位回落。在岸人民币6.7123，离岸人民币6.7146。10年美债收益率4.989%逼近5%关口。</p>
+<div class="impact"><strong>说人话：</strong>美元106+人民币6.71=外部压力仍在。10年美债逼近5%是危险信号——如果突破5%，全球risk asset还要承压。但人民币没崩说明国内基本面撑得住。</div>
+</div>
+
+<div class="news-item level-b">
+<div class="tags">
+<span class="tag level b">重要</span>
+<span class="tag source">财联社 / 东方财富</span>
+</div>
+<h3>5G/通信方向资金活跃：5G板块净流入靠前</h3>
+<p>5G/通信相关方向资金活跃——5G板块净流入靠前，消费电子/机器人概念也获得资金流入。资金从昨天"光模块独撑"扩散到"多线开花"——5G/通信/消费电子/机器人/网络安全都有钱进。</p>
+<div class="impact"><strong>说人话：</strong>资金扩散是好事——说明不是"一条线走到黑"。5G/通信/消费电子/机器人/网络安全五条线同时吸金，科技方向情绪全面回暖。但缩量503亿说明增量资金还没来——是存量博弈不是新牛市。</div>
+</div>
+
+<div class="news-item level-c">
+<div class="tags">
+<span class="tag level c">关注</span>
+<span class="tag source">Reuters / Bloomberg</span>
+</div>
+<h3>COMEX黄金回调：贵金属承压</h3>
+<p>COMEX黄金继续回调——美元走强+美债收益率高位压制贵金属。白银同步下跌。黄金股逆势走强——万国黄金集团+6%。市场在"通胀预期+加息预期"之间博弈。</p>
+<div class="impact"><strong>说人话：</strong>黄金回调但黄金股走强——奇怪但合理。黄金股走的是"国内定价"逻辑（人民币计价黄金没跌那么多），不是"国际定价"逻辑。</div>
+</div>
+
+<div class="news-item level-c">
+<div class="tags">
+<span class="tag level c">关注</span>
+<span class="tag source">美联储 / Bloomberg</span>
+</div>
+<h3>美联储加息预期持续：1月加息概率维持高位</h3>
+<p>美联储1月加息概率维持高位——市场在定价"higher for longer"。威廉姆斯（纽约联储主席）讲话偏鹰——"AI可能推高通胀"。美联储加息预期是美股/全球市场核心压力源。</p>
+<div class="impact"><strong>说人话：</strong>威廉姆斯说"AI可能推高通胀"是新逻辑——如果AI真的推高通胀，美联储更不敢降息。这对科技股是长期压力——高利率+高估值=杀估值。</div>
+</div>
+
+</div>
+</div>
+
+<!-- 五维度分析 -->
+<div class="section" id="dimension">
+<h2><span class="icon">🔮</span>五维度分析</h2>
+<div class="dim-list">
+<div class="dim-card">
+<div class="header">
+<span class="title">📡 消息面</span>
+<span class="stars">★★★★☆</span>
+</div>
+<div class="text">利好：费半+6%英伟达止跌+机器人/消费电子/网络安全多线涨停潮+2700股上涨。利空：沪指三连跌+缩量503亿+恒指三连跌+油价破80。中性：美元106+人民币6.71。消息面偏多——费半反弹+科技多线开花提振情绪。</div>
+</div>
+<div class="dim-card">
+<div class="header">
+<span class="title">😰 情绪面</span>
+<span class="stars">★★★☆☆</span>
+</div>
+<div class="text">成交1.35万亿缩量503亿但2700股上涨+涨停50家——赚钱效应回升到50%以上。电科网安14天7板是市场最高标——只要它不倒短线情绪就不会崩。从昨天"3943股下跌"到今天"2700股上涨"——情绪修复明显。但缩量说明增量资金还没来。</div>
+</div>
+<div class="dim-card">
+<div class="header">
+<span class="title">📐 技术面</span>
+<span class="stars">★★★☆☆</span>
+</div>
+<div class="text">沪指-0.17%三连跌但2700股上涨——"指数弱个股强"。3600是短期生命线，跌破看3550。创业板+0.31%四连涨相对强势。科创50-0.27%偏弱——科技成长内部分化。费半+6%如果明天传导，A股科技方向情绪会更好。</div>
+</div>
+<div class="dim-card">
+<div class="header">
+<span class="title">🏛️ 政策面</span>
+<span class="stars">★★★☆☆</span>
+</div>
+<div class="text">今日无重大政策催化。年末资金博弈格局——机构锁利、散户观望。美联储1月加息概率维持高位+威廉姆斯"AI推高通胀"新逻辑构成外部压力。国内政策底明确，等待明年两会催化。</div>
+</div>
+<div class="dim-card">
+<div class="header">
+<span class="title">💰 资金面</span>
+<span class="stars">★★★☆☆</span>
+</div>
+<div class="text">5G/通信/消费电子/机器人/网络安全多线吸金——资金从"光模块独撑"扩散到"多线开花"。但缩量503亿说明增量资金追高意愿不足——存量博弈。电科网安14天7板吸引短线资金——龙头效应明显。</div>
+</div>
+</div>
+</div>
+
+<!-- 涨跌对比图 -->
+<div class="chart-section" id="compare">
+<h2><span class="icon">📊</span>涨跌对比</h2>
+<canvas id="compareChart" height="280"></canvas>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script>
+new Chart(document.getElementById('compareChart'), {
+type: 'bar',
+data: {
+labels: ['沪指', '深成指', '创业板', '科创50', '恒生', '恒生科技', '道指', '标普', '纳指', '费半'],
+datasets: [{
+label: '涨跌幅(%)',
+data: [-0.17, 0.07, 0.31, -0.27, -0.38, -0.08, 0.43, 1.17, 1.48, 6.00],
+backgroundColor: function(ctx) { return ctx.raw >= 0 ? 'rgba(231,76,60,0.7)' : 'rgba(39,174,96,0.7)'; },
+borderRadius: 4
+}]
+},
+options: {
+responsive: true,
+plugins: { legend: { display: false } },
+scales: {
+y: { beginAtZero: true, ticks: { callback: function(v) { return v + '%'; } } }
+}
+}
+});
+</script>
+
+<!-- 产业热力图 -->
+<div class="section" id="industry">
+<h2><span class="icon">🏭</span>六大产业热力图</h2>
+<div class="ind-grid">
+<div class="ind-card up">
+<div class="name">人形机器人</div>
+<div class="val">涨停潮</div>
+<div class="note">襄阳轴承/北特科技/秦安股份等</div>
+</div>
+<div class="ind-card up">
+<div class="name">消费电子</div>
+<div class="val">+2.5%</div>
+<div class="note">惠威科技涨停</div>
+</div>
+<div class="ind-card up">
+<div class="name">网络安全</div>
+<div class="val">涨停潮</div>
+<div class="note">电科网安14天7板</div>
+</div>
+<div class="ind-card up">
+<div class="name">石油石化</div>
+<div class="val">+1.8%</div>
+<div class="note">油价破80受益</div>
+</div>
+<div class="ind-card down">
+<div class="name">光模块/CPO</div>
+<div class="val">-0.5%</div>
+<div class="note">昨天涨太多今天回调</div>
+</div>
+<div class="ind-card down">
+<div class="name">科创50</div>
+<div class="val">-0.27%</div>
+<div class="note">科技成长内部分化</div>
+</div>
+</div>
+</div>
+
+<!-- 付费引导卡片 -->
+<div class="section" id="subscribe">
+<h2><span class="icon">💎</span>想看深度推演？</h2>
+<div class="pay-card">
+<h3>付费版 = 完整版</h3>
+<div class="sub">今日速览 + 五维度深挖 + 策略研判，一份报告看完全部</div>
+<div class="pay-grid">
+<div class="pay-item">
+<div class="title">📡 消息面</div>
+<div class="free">免费版：★★★★☆ 一句话评级</div>
+<div class="paid">→ 付费版：5-7条消息逐条拆解+🔍推理过程+📌结论，告诉你每条消息影响什么、怎么传导</div>
+</div>
+<div class="pay-item">
+<div class="title">😰 情绪面</div>
+<div class="free">免费版：★★★☆☆ 一句话评级</div>
+<div class="paid">→ 付费版：涨停/跌停比、赚钱效应指数、融资融券变化、散户/机构持仓比——量化情绪</div>
+</div>
+<div class="pay-item">
+<div class="title">📐 技术面</div>
+<div class="free">免费版：★★★☆☆ 一句话评级</div>
+<div class="paid">→ 付费版：支撑/压力位、MACD/RSI/KDJ信号、量价背离分析、关键均线解读</div>
+</div>
+<div class="pay-item">
+<div class="title">🏛️ 政策面</div>
+<div class="free">免费版：★★★☆☆ 一句话评级</div>
+<div class="paid">→ 付费版：政策原文拆解+影响链条+受益板块+时间窗口，不只告诉你"有利好"还告诉你"利好谁"</div>
+</div>
+<div class="pay-item">
+<div class="title">💰 资金面</div>
+<div class="free">免费版：★★★☆☆ 一句话评级</div>
+<div class="paid">→ 付费版：北向/南向/主力三路资金+超大单/大单/中单/小单分级+行业净流入流出TOP5+两融余额+完整推理过程</div>
+</div>
+</div>
+<div class="pay-extra">
+<div class="title">另外还包含这些模块：</div>
+<div class="list">🔥 板块热力图（10大板块格局总结）<br>🎯 焦点个股（16个chip+三个对比深度callout）<br>📦 大宗商品（18行详细表格+四段解读）<br>🏭 产业高频数据（6个产业×6条量化数据）<br>🧭 策略研判（短期+中期+长期+9个方向标签+7条风险清单）<br>❓ 每日问答（机构最关心的5个问题）</div>
+</div>
+<a href="https://t.zsxq.com/17e" class="pay-btn" target="_blank">💎 加入知识星球 · 看完整版</a>
+</div>
+</div>
+
+<!-- 今日问答 -->
+<div class="section qa-section" id="qa">
+<h2><span class="icon">❓</span>今日问答</h2>
+<div class="qa-item">
+<div class="q">Q1：电科网安14天7板，还能追吗？</div>
+<div class="a">14天7板是市场最高标——只要它不倒，短线情绪就不会崩。但7板之后追高风险极大——一旦断板就是天地板。建议：已经持有的可以继续拿（设好止损），没持有的别追——等它断板后看能不能二波。网络安全方向可以关注低位补涨股（太极股份/中安科等）。</div>
+</div>
+<div class="qa-item">
+<div class="q">Q2：费半+6%，明天A股存储/半导体会跟涨吗？</div>
+<div class="a">大概率跟涨——费半+6%是近几个月最大单日涨幅，英伟达止跌+存储股暴涨。A股兆易创新/北京君正/恒烁股份等存储概念明天大概率高开。但注意：A股存储已经不像11月那样"跟涨不跟跌"——国产替代有自己的节奏。如果高开后放量上涨可以继续拿，如果高开后放量滞涨就要小心——"利好出尽是利空"。</div>
+</div>
+<div class="qa-item">
+<div class="q">Q3：沪指三连跌，3600守得住吗？</div>
+<div class="a">3600是短期生命线——如果跌破看3550。但今天2700股上涨+涨停50家说明钱没跑只是换方向。沪指三连跌主要是权重股（银行/石油）拖累，不是科技股崩盘。如果明天费半传导+科技继续强，沪指有望止跌反弹。关键看3600——守住就是"洗盘"，破了就是"趋势转弱"。</div>
+</div>
+</div>
+
+<!-- 今日投票 -->
+<div class="section vote-section" id="vote">
+<h2><span class="icon">🗳️</span>今日投票</h2>
+<div class="vote-card">
+<div class="title">费半+6%英伟达止跌，明天A股科技方向你会？</div>
+<div class="vote-option">
+<div class="vote-radio"></div>
+<div class="vote-label">A. 追存储/半导体，跟涨费半</div>
+</div>
+<div class="vote-option">
+<div class="vote-radio"></div>
+<div class="vote-label">B. 继续拿机器人/网络安全</div>
+</div>
+<div class="vote-option">
+<div class="vote-radio"></div>
+<div class="vote-label">C. 等光模块回调再进</div>
+</div>
+<div class="vote-option">
+<div class="vote-radio"></div>
+<div class="vote-label">D. 跑，利好出尽是利空</div>
+</div>
+</div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+<p>📊 每日全球股市观察 | 2026年12月17日</p>
+<p>数据截至 16:00 CST（A股/港股）及 16:00 CST（美股12月16日收盘）</p>
+<p>信源：东方财富 / 财联社 / 新浪财经 / Wind / Bloomberg / Reuters / CNBC / FT / 新华社</p>
+<p>© 2026 见势研究 | <a href="https://lu890121-maker.github.io/stock-daily/">在线阅读版</a> | <a href="https://t.zsxq.com/17e">知识星球（付费版）</a></p>
+</div>
+
+</div>
+</body>
+</html>
